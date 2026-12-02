@@ -1,1 +1,72 @@
-{"attachment":{"enabled":false,"required":false},"bucket":"main-preview","displayFields":["firstPartyDomain","thirdPartyDomain"],"flags":["startup"],"id":"fingerprinting-protection-overrides","last_modified":1796169668124,"schema":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"firstPartyDomain":{"description":"The first-party domain associated with the override. Use '*' to match all domains. Only legit domains allowed.","pattern":"^(\\*|(?!-)[A-Za-z0-9-]{1,63}(?<!-)\\.)+[A-Za-z]{2,6}$","type":"string"},"overrides":{"description":"The fingerprinting overrides. See https://searchfox.org/mozilla-central/source/toolkit/components/resistfingerprinting/RFPTargets.inc for details.","pattern":"^[+-][A-Za-z]+(?:,[+-][A-Za-z]+)*$","type":"string"},"thirdPartyDomain":{"description":"The third-party domain associated with the override. Use '*' to match all domains. Only legit domains allowed. Leave this field empty if the override is only for the first-party context.","pattern":"^(\\*|(?!-)[A-Za-z0-9-]{1,63}(?<!-)\\.)+[A-Za-z]{2,6}$","type":"string"}},"required":["firstPartyDomain","overrides"],"title":"Fingerprinting Overrides","type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"36aorsozx4x252ez4beenewzjk","signature":"wCdD1e1jgDBObUVbWhDXRZ2obyvJvP26_80ehbGeieI5EJPVW8u3MGjLBqUyF3XQUZsj8cWVpHlwjvSouedG5eDEMDEZCTmrAHYkFFjz6_XLzJ3oDf0zuWj8cYUxG1Fd","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"36aorsozx4x252ez4beenewzjk","signature":"wCdD1e1jgDBObUVbWhDXRZ2obyvJvP26_80ehbGeieI5EJPVW8u3MGjLBqUyF3XQUZsj8cWVpHlwjvSouedG5eDEMDEZCTmrAHYkFFjz6_XLzJ3oDf0zuWj8cYUxG1Fd","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"fdbw28ap144k3raiui19sr9z6","signature":"x-uOFBESEE3zbn_KTWfVgbeBMtZfv9LrBqHd2T4p_3v5AdGm_tKlcky1D5IxkMnSnYq1BnP4YyJclYqMMrWdYLAoFEQBNbw-uO36c74zgoGIC-v_X2wt1_LxeTzvST_u","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": false,
+    "required": false
+  },
+  "bucket": "main-preview",
+  "displayFields": [
+    "firstPartyDomain",
+    "thirdPartyDomain"
+  ],
+  "flags": [
+    "startup"
+  ],
+  "id": "fingerprinting-protection-overrides",
+  "last_modified": 1796169668124,
+  "schema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "properties": {
+      "firstPartyDomain": {
+        "description": "The first-party domain associated with the override. Use '*' to match all domains. Only legit domains allowed.",
+        "pattern": "^(\\*|(?!-)[A-Za-z0-9-]{1,63}(?<!-)\\.)+[A-Za-z]{2,6}$",
+        "type": "string"
+      },
+      "overrides": {
+        "description": "The fingerprinting overrides. See https://searchfox.org/mozilla-central/source/toolkit/components/resistfingerprinting/RFPTargets.inc for details.",
+        "pattern": "^[+-][A-Za-z]+(?:,[+-][A-Za-z]+)*$",
+        "type": "string"
+      },
+      "thirdPartyDomain": {
+        "description": "The third-party domain associated with the override. Use '*' to match all domains. Only legit domains allowed. Leave this field empty if the override is only for the first-party context.",
+        "pattern": "^(\\*|(?!-)[A-Za-z0-9-]{1,63}(?<!-)\\.)+[A-Za-z]{2,6}$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "firstPartyDomain",
+      "overrides"
+    ],
+    "title": "Fingerprinting Overrides",
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "36aorsozx4x252ez4beenewzjk",
+    "signature": "wCdD1e1jgDBObUVbWhDXRZ2obyvJvP26_80ehbGeieI5EJPVW8u3MGjLBqUyF3XQUZsj8cWVpHlwjvSouedG5eDEMDEZCTmrAHYkFFjz6_XLzJ3oDf0zuWj8cYUxG1Fd",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "36aorsozx4x252ez4beenewzjk",
+      "signature": "wCdD1e1jgDBObUVbWhDXRZ2obyvJvP26_80ehbGeieI5EJPVW8u3MGjLBqUyF3XQUZsj8cWVpHlwjvSouedG5eDEMDEZCTmrAHYkFFjz6_XLzJ3oDf0zuWj8cYUxG1Fd",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "fdbw28ap144k3raiui19sr9z6",
+      "signature": "x-uOFBESEE3zbn_KTWfVgbeBMtZfv9LrBqHd2T4p_3v5AdGm_tKlcky1D5IxkMnSnYq1BnP4YyJclYqMMrWdYLAoFEQBNbw-uO36c74zgoGIC-v_X2wt1_LxeTzvST_u",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
