@@ -1,1 +1,79 @@
-{"bucket":"main-preview","displayFields":["Name","Domain","BreachDate","AddedDate","PwnCount"],"id":"fxmonitor-breaches","last_modified":1796169638035,"schema":{"properties":{"AddedDate":{"description":"Date the breach was added to HIBP","title":"Added Date","type":"string"},"BreachDate":{"description":"Date of breach","title":"Breach Date","type":"string"},"DataClasses":{"description":"What categories of data were involved in the breach? E.g., \"Email addresses\",\n\"Passwords\", etc.","items":{"type":"string"},"title":"Breached Data","type":"array"},"Domain":{"description":"Domain of breached site","title":"Breach Domain","type":"string"},"Name":{"description":"Name of breach","title":"Breach Name","type":"string"},"PwnCount":{"description":"Number of compromised accounts","title":"PwnCount","type":"number"}},"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"yta6mssmke8238c3xtgm6hrfg","signature":"OY7CjwwA-HXHRIlgK0lTmxWrw8yt-5YaCgzMrOrg4WTC40eodOxX2W-hGpc0-bkkMkEoUea7Nbld85NEU2WZhIvbNycYMHYRyj2NKeOqFcjx2qBThNCR1Y3sZ1DhLYrz","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"yta6mssmke8238c3xtgm6hrfg","signature":"OY7CjwwA-HXHRIlgK0lTmxWrw8yt-5YaCgzMrOrg4WTC40eodOxX2W-hGpc0-bkkMkEoUea7Nbld85NEU2WZhIvbNycYMHYRyj2NKeOqFcjx2qBThNCR1Y3sZ1DhLYrz","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"3fa6uasvjdcqf2k7691x6vfwba","signature":"_9JNRzwv-1tnVk56Ew074Nc8IGAkJTm7xcB3d_hgN56JsB_MesPWVplk3uw-sovkbu0jsi9AD-6yi3w2xVzrFDwvF1jld-Ye9hai_qXWhE7gEVqo_76ZzgYKn4sSPj6x","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}]}
+{
+  "bucket": "main-preview",
+  "displayFields": [
+    "Name",
+    "Domain",
+    "BreachDate",
+    "AddedDate",
+    "PwnCount"
+  ],
+  "id": "fxmonitor-breaches",
+  "last_modified": 1796169638035,
+  "schema": {
+    "properties": {
+      "AddedDate": {
+        "description": "Date the breach was added to HIBP",
+        "title": "Added Date",
+        "type": "string"
+      },
+      "BreachDate": {
+        "description": "Date of breach",
+        "title": "Breach Date",
+        "type": "string"
+      },
+      "DataClasses": {
+        "description": "What categories of data were involved in the breach? E.g., \"Email addresses\",\n\"Passwords\", etc.",
+        "items": {
+          "type": "string"
+        },
+        "title": "Breached Data",
+        "type": "array"
+      },
+      "Domain": {
+        "description": "Domain of breached site",
+        "title": "Breach Domain",
+        "type": "string"
+      },
+      "Name": {
+        "description": "Name of breach",
+        "title": "Breach Name",
+        "type": "string"
+      },
+      "PwnCount": {
+        "description": "Number of compromised accounts",
+        "title": "PwnCount",
+        "type": "number"
+      }
+    },
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "yta6mssmke8238c3xtgm6hrfg",
+    "signature": "OY7CjwwA-HXHRIlgK0lTmxWrw8yt-5YaCgzMrOrg4WTC40eodOxX2W-hGpc0-bkkMkEoUea7Nbld85NEU2WZhIvbNycYMHYRyj2NKeOqFcjx2qBThNCR1Y3sZ1DhLYrz",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "yta6mssmke8238c3xtgm6hrfg",
+      "signature": "OY7CjwwA-HXHRIlgK0lTmxWrw8yt-5YaCgzMrOrg4WTC40eodOxX2W-hGpc0-bkkMkEoUea7Nbld85NEU2WZhIvbNycYMHYRyj2NKeOqFcjx2qBThNCR1Y3sZ1DhLYrz",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "3fa6uasvjdcqf2k7691x6vfwba",
+      "signature": "_9JNRzwv-1tnVk56Ew074Nc8IGAkJTm7xcB3d_hgN56JsB_MesPWVplk3uw-sovkbu0jsi9AD-6yi3w2xVzrFDwvF1jld-Ye9hai_qXWhE7gEVqo_76ZzgYKn4sSPj6x",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ]
+}
