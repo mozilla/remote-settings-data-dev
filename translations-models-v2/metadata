@@ -1,1 +1,175 @@
-{"attachment":{"enabled":true,"required":true},"bucket":"main-preview","displayFields":["name","sourceLanguage","targetLanguage","fileType","architecture","version","decompressedHash","decompressedSize","filter_expression"],"flags":["startup"],"id":"translations-models-v2","last_modified":1796169650748,"schema":{"properties":{"architecture":{"description":"The architecture of the model","title":"Architecture","type":"string"},"attachment":{"additionalProperties":false,"description":"Information about the attached file.","properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"location":{"title":"URL","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"original":{"additionalProperties":false,"properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"size":{"title":"Size (bytes)","type":"number"}},"title":"Pre-gzipped file","type":"object"},"size":{"title":"Size (bytes)","type":"number"}},"title":"The attachment itself","type":"object"},"decompressedHash":{"description":"The hash of the decompressed file","title":"Hash (decompressed)","type":"string"},"decompressedSize":{"description":"The size of the decompressed file","title":"Size (decompressed, bytes)","type":"number"},"fileType":{"enum":["model","lex","vocab","qualityModel","srcvocab","trgvocab"]},"filter_expression":{"description":"A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how","pattern":"^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$","title":"Filter Expression","type":"string"},"id":{"type":"string"},"name":{"description":"The name of the language model","title":"Name","type":"string"},"sourceLanguage":{"description":"The BCP 47 language tag of the source text","title":"Source Language","type":"string"},"targetLanguage":{"description":"The BCP 47 language tag of the translated text","title":"Target Language","type":"string"},"version":{"description":"The version of the model","title":"Version","type":"string"}},"required":["architecture","fileType","filter_expression","decompressedHash","id","name","decompressedSize","sourceLanguage","targetLanguage","version"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"13z3j82ah13dl1ifytmh9ogp7j","signature":"6dhDSxCHyhKfPGNXZgFKgWnu7UIGAuWdZHNXOrQQzfLUknMWGt7ORp0As-HqEdn2yellbJ8a8ANbkRVFw6db_bM_ec4zD2cKjXwKVqHdhyqXi1WYJjSw9BqP3R8nPlh1","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"13z3j82ah13dl1ifytmh9ogp7j","signature":"6dhDSxCHyhKfPGNXZgFKgWnu7UIGAuWdZHNXOrQQzfLUknMWGt7ORp0As-HqEdn2yellbJ8a8ANbkRVFw6db_bM_ec4zD2cKjXwKVqHdhyqXi1WYJjSw9BqP3R8nPlh1","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"34gn9x5dmgkk02pxnjbho0fpmx","signature":"znDDdEUuptzoaBbijt4hwHpT4xewMGwLHkS35tp5XYVNBQS-oUDS6B2uMzj1mD4NteA5Z5X0iXQRjo3ABC-qAV4e0jeL4esbLyfomb6I_kgAOe8ZAcMkl4zAtUkv2Z6U","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": true,
+    "required": true
+  },
+  "bucket": "main-preview",
+  "displayFields": [
+    "name",
+    "sourceLanguage",
+    "targetLanguage",
+    "fileType",
+    "architecture",
+    "version",
+    "decompressedHash",
+    "decompressedSize",
+    "filter_expression"
+  ],
+  "flags": [
+    "startup"
+  ],
+  "id": "translations-models-v2",
+  "last_modified": 1796169650748,
+  "schema": {
+    "properties": {
+      "architecture": {
+        "description": "The architecture of the model",
+        "title": "Architecture",
+        "type": "string"
+      },
+      "attachment": {
+        "additionalProperties": false,
+        "description": "Information about the attached file.",
+        "properties": {
+          "filename": {
+            "title": "Filename",
+            "type": "string"
+          },
+          "hash": {
+            "title": "Hash",
+            "type": "string"
+          },
+          "location": {
+            "title": "URL",
+            "type": "string"
+          },
+          "mimetype": {
+            "title": "MIME type",
+            "type": "string"
+          },
+          "original": {
+            "additionalProperties": false,
+            "properties": {
+              "filename": {
+                "title": "Filename",
+                "type": "string"
+              },
+              "hash": {
+                "title": "Hash",
+                "type": "string"
+              },
+              "mimetype": {
+                "title": "MIME type",
+                "type": "string"
+              },
+              "size": {
+                "title": "Size (bytes)",
+                "type": "number"
+              }
+            },
+            "title": "Pre-gzipped file",
+            "type": "object"
+          },
+          "size": {
+            "title": "Size (bytes)",
+            "type": "number"
+          }
+        },
+        "title": "The attachment itself",
+        "type": "object"
+      },
+      "decompressedHash": {
+        "description": "The hash of the decompressed file",
+        "title": "Hash (decompressed)",
+        "type": "string"
+      },
+      "decompressedSize": {
+        "description": "The size of the decompressed file",
+        "title": "Size (decompressed, bytes)",
+        "type": "number"
+      },
+      "fileType": {
+        "enum": [
+          "model",
+          "lex",
+          "vocab",
+          "qualityModel",
+          "srcvocab",
+          "trgvocab"
+        ]
+      },
+      "filter_expression": {
+        "description": "A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how",
+        "pattern": "^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$",
+        "title": "Filter Expression",
+        "type": "string"
+      },
+      "id": {
+        "type": "string"
+      },
+      "name": {
+        "description": "The name of the language model",
+        "title": "Name",
+        "type": "string"
+      },
+      "sourceLanguage": {
+        "description": "The BCP 47 language tag of the source text",
+        "title": "Source Language",
+        "type": "string"
+      },
+      "targetLanguage": {
+        "description": "The BCP 47 language tag of the translated text",
+        "title": "Target Language",
+        "type": "string"
+      },
+      "version": {
+        "description": "The version of the model",
+        "title": "Version",
+        "type": "string"
+      }
+    },
+    "required": [
+      "architecture",
+      "fileType",
+      "filter_expression",
+      "decompressedHash",
+      "id",
+      "name",
+      "decompressedSize",
+      "sourceLanguage",
+      "targetLanguage",
+      "version"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "13z3j82ah13dl1ifytmh9ogp7j",
+    "signature": "6dhDSxCHyhKfPGNXZgFKgWnu7UIGAuWdZHNXOrQQzfLUknMWGt7ORp0As-HqEdn2yellbJ8a8ANbkRVFw6db_bM_ec4zD2cKjXwKVqHdhyqXi1WYJjSw9BqP3R8nPlh1",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "13z3j82ah13dl1ifytmh9ogp7j",
+      "signature": "6dhDSxCHyhKfPGNXZgFKgWnu7UIGAuWdZHNXOrQQzfLUknMWGt7ORp0As-HqEdn2yellbJ8a8ANbkRVFw6db_bM_ec4zD2cKjXwKVqHdhyqXi1WYJjSw9BqP3R8nPlh1",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "34gn9x5dmgkk02pxnjbho0fpmx",
+      "signature": "znDDdEUuptzoaBbijt4hwHpT4xewMGwLHkS35tp5XYVNBQS-oUDS6B2uMzj1mD4NteA5Z5X0iXQRjo3ABC-qAV4e0jeL4esbLyfomb6I_kgAOe8ZAcMkl4zAtUkv2Z6U",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
