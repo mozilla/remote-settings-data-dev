@@ -1,1 +1,65 @@
-{"bucket":"main-preview","displayFields":["id","name","status","version"],"id":"devtools-compatibility-browsers","last_modified":1796169628342,"schema":{"properties":{"browserid":{"description":"A string that will be used to identify a browser (e.g. chrome, firefox_android,\n\u2026), not tied to a specific name","title":"Browser Id","type":"string"},"name":{"description":"The name of the browser (e.g. Chrome, Firefox for Android, \u2026)","title":"Name","type":"string"},"status":{"description":"Extra information on the version (e.g. current, nightly, esr, \u2026)","title":"Status","type":"string"},"version":{"description":"The version of the browser (e.g. 99, 15.1, \u2026)","title":"Version","type":"string"}},"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1tcdd49a0t6mw3loaaumxllea4","signature":"5UbLtkmV04UJlAgL4EwvxyYl_o6yEvbn_KDM3mpoBTU3coGOLxNZ6xnvCCgIZEOfFYvAlJOqTVD34uxSgeY33hhFsEbnaLePuWo2zZZbRJf_a53a_xzgmnw0PPZwWnwO","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1tcdd49a0t6mw3loaaumxllea4","signature":"5UbLtkmV04UJlAgL4EwvxyYl_o6yEvbn_KDM3mpoBTU3coGOLxNZ6xnvCCgIZEOfFYvAlJOqTVD34uxSgeY33hhFsEbnaLePuWo2zZZbRJf_a53a_xzgmnw0PPZwWnwO","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"36zogba6bjzpn2zmex35amu9sq","signature":"9SOHB5FsV2kk2JYeHSC5asocNKq1XNpmW1HaBKcOyk45jLzJ_BQws_WbRC4znKgZ9BWptHNMAdNbCSXjsqwMpAUtcJxKISd425N7YgJRRJCc1pQcxqc53IcOfUerxib6","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}]}
+{
+  "bucket": "main-preview",
+  "displayFields": [
+    "id",
+    "name",
+    "status",
+    "version"
+  ],
+  "id": "devtools-compatibility-browsers",
+  "last_modified": 1796169628342,
+  "schema": {
+    "properties": {
+      "browserid": {
+        "description": "A string that will be used to identify a browser (e.g. chrome, firefox_android,\n\u2026), not tied to a specific name",
+        "title": "Browser Id",
+        "type": "string"
+      },
+      "name": {
+        "description": "The name of the browser (e.g. Chrome, Firefox for Android, \u2026)",
+        "title": "Name",
+        "type": "string"
+      },
+      "status": {
+        "description": "Extra information on the version (e.g. current, nightly, esr, \u2026)",
+        "title": "Status",
+        "type": "string"
+      },
+      "version": {
+        "description": "The version of the browser (e.g. 99, 15.1, \u2026)",
+        "title": "Version",
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "1tcdd49a0t6mw3loaaumxllea4",
+    "signature": "5UbLtkmV04UJlAgL4EwvxyYl_o6yEvbn_KDM3mpoBTU3coGOLxNZ6xnvCCgIZEOfFYvAlJOqTVD34uxSgeY33hhFsEbnaLePuWo2zZZbRJf_a53a_xzgmnw0PPZwWnwO",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "1tcdd49a0t6mw3loaaumxllea4",
+      "signature": "5UbLtkmV04UJlAgL4EwvxyYl_o6yEvbn_KDM3mpoBTU3coGOLxNZ6xnvCCgIZEOfFYvAlJOqTVD34uxSgeY33hhFsEbnaLePuWo2zZZbRJf_a53a_xzgmnw0PPZwWnwO",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "36zogba6bjzpn2zmex35amu9sq",
+      "signature": "9SOHB5FsV2kk2JYeHSC5asocNKq1XNpmW1HaBKcOyk45jLzJ_BQws_WbRC4znKgZ9BWptHNMAdNbCSXjsqwMpAUtcJxKISd425N7YgJRRJCc1pQcxqc53IcOfUerxib6",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ]
+}
