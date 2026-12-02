@@ -1,1 +1,149 @@
-{"attachment":{"enabled":true,"required":true},"bucket":"main-preview","displayFields":["name","fromLang","toLang","fileType","version","filter_expression"],"id":"translations-models","last_modified":1796169648931,"schema":{"properties":{"attachment":{"additionalProperties":false,"description":"Information about the attached file.","properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"location":{"title":"URL","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"original":{"additionalProperties":false,"properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"size":{"title":"Size (bytes)","type":"number"}},"title":"Pre-gzipped file","type":"object"},"size":{"title":"Size (bytes)","type":"number"}},"title":"The attachment itself","type":"object"},"fileType":{"enum":["model","lex","vocab","qualityModel","srcvocab","trgvocab"]},"filter_expression":{"description":"A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how","pattern":"^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$","title":"Filter Expression","type":"string"},"fromLang":{"description":"The BCP 47 language tag that will be translated from","title":"From Language","type":"string"},"id":{"type":"string"},"name":{"description":"The name of the language model","title":"Name","type":"string"},"toLang":{"description":"The BCP 47 language tag that will be translated to","title":"To Language","type":"string"},"version":{"description":"The version of the model","title":"Version","type":"string"}},"required":["name","version","fromLang","toLang","fileType"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1v6lwdk8jbzyrk0t0av0umifh","signature":"kufJ_gy3N-sjcBeQHGicG6M4RX9qlxaOtN66uB0Cvf953-End3slHzmb8QPvB2iXNZi_WjNGWDdWmH0QIfJLuqQRZpzXCMROogbLK8naMsGXR0OoBRRlNT0j9-WnuDZQ","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1v6lwdk8jbzyrk0t0av0umifh","signature":"kufJ_gy3N-sjcBeQHGicG6M4RX9qlxaOtN66uB0Cvf953-End3slHzmb8QPvB2iXNZi_WjNGWDdWmH0QIfJLuqQRZpzXCMROogbLK8naMsGXR0OoBRRlNT0j9-WnuDZQ","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"2cdorrrjjay51s8p2301yyukr","signature":"zpk9a5J7C_PLY0PkaV86VeT34oNG-sqh6y23mJ0UWKnt5JPUNLBfgNVeIwR7o2YLD-iQD0MU6GYW1VYsBBJ2U2vZpYCCmObixrPY6Sz8ATHvXwzVQ9-YU8DdgJbGi-vG","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": true,
+    "required": true
+  },
+  "bucket": "main-preview",
+  "displayFields": [
+    "name",
+    "fromLang",
+    "toLang",
+    "fileType",
+    "version",
+    "filter_expression"
+  ],
+  "id": "translations-models",
+  "last_modified": 1796169648931,
+  "schema": {
+    "properties": {
+      "attachment": {
+        "additionalProperties": false,
+        "description": "Information about the attached file.",
+        "properties": {
+          "filename": {
+            "title": "Filename",
+            "type": "string"
+          },
+          "hash": {
+            "title": "Hash",
+            "type": "string"
+          },
+          "location": {
+            "title": "URL",
+            "type": "string"
+          },
+          "mimetype": {
+            "title": "MIME type",
+            "type": "string"
+          },
+          "original": {
+            "additionalProperties": false,
+            "properties": {
+              "filename": {
+                "title": "Filename",
+                "type": "string"
+              },
+              "hash": {
+                "title": "Hash",
+                "type": "string"
+              },
+              "mimetype": {
+                "title": "MIME type",
+                "type": "string"
+              },
+              "size": {
+                "title": "Size (bytes)",
+                "type": "number"
+              }
+            },
+            "title": "Pre-gzipped file",
+            "type": "object"
+          },
+          "size": {
+            "title": "Size (bytes)",
+            "type": "number"
+          }
+        },
+        "title": "The attachment itself",
+        "type": "object"
+      },
+      "fileType": {
+        "enum": [
+          "model",
+          "lex",
+          "vocab",
+          "qualityModel",
+          "srcvocab",
+          "trgvocab"
+        ]
+      },
+      "filter_expression": {
+        "description": "A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how",
+        "pattern": "^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$",
+        "title": "Filter Expression",
+        "type": "string"
+      },
+      "fromLang": {
+        "description": "The BCP 47 language tag that will be translated from",
+        "title": "From Language",
+        "type": "string"
+      },
+      "id": {
+        "type": "string"
+      },
+      "name": {
+        "description": "The name of the language model",
+        "title": "Name",
+        "type": "string"
+      },
+      "toLang": {
+        "description": "The BCP 47 language tag that will be translated to",
+        "title": "To Language",
+        "type": "string"
+      },
+      "version": {
+        "description": "The version of the model",
+        "title": "Version",
+        "type": "string"
+      }
+    },
+    "required": [
+      "name",
+      "version",
+      "fromLang",
+      "toLang",
+      "fileType"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "1v6lwdk8jbzyrk0t0av0umifh",
+    "signature": "kufJ_gy3N-sjcBeQHGicG6M4RX9qlxaOtN66uB0Cvf953-End3slHzmb8QPvB2iXNZi_WjNGWDdWmH0QIfJLuqQRZpzXCMROogbLK8naMsGXR0OoBRRlNT0j9-WnuDZQ",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "1v6lwdk8jbzyrk0t0av0umifh",
+      "signature": "kufJ_gy3N-sjcBeQHGicG6M4RX9qlxaOtN66uB0Cvf953-End3slHzmb8QPvB2iXNZi_WjNGWDdWmH0QIfJLuqQRZpzXCMROogbLK8naMsGXR0OoBRRlNT0j9-WnuDZQ",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "2cdorrrjjay51s8p2301yyukr",
+      "signature": "zpk9a5J7C_PLY0PkaV86VeT34oNG-sqh6y23mJ0UWKnt5JPUNLBfgNVeIwR7o2YLD-iQD0MU6GYW1VYsBBJ2U2vZpYCCmObixrPY6Sz8ATHvXwzVQ9-YU8DdgJbGi-vG",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
