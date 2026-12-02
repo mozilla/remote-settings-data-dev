@@ -1,1 +1,131 @@
-{"attachment":{"enabled":false,"required":false},"bucket":"main-preview","displayFields":["name","code"],"id":"basti-firefox-vpn-test-serverlist","last_modified":1796169653302,"schema":{"$defs":{"ProtocolConnect":{"additionalProperties":false,"properties":{"host":{"type":"string"},"name":{"const":"connect","default":"connect"},"port":{"maximum":65535,"minimum":1,"type":"integer"}},"required":["name","host","port"],"title":"connect","type":"object"},"ProtocolMasque":{"additionalProperties":false,"properties":{"host":{"type":"string"},"name":{"const":"masque","default":"masque"},"port":{"maximum":65535,"minimum":1,"type":"integer"},"templateString":{"default":".well-known/masque/udp/{target_host}/{target_port}","type":"string"}},"required":["name","host","port","templateString"],"title":"masque","type":"object"}},"$id":"CountryWithCitiesAndServers.json","$schema":"http://json-schema.org/draft-07/schema#","additionalProperties":true,"properties":{"protocols":{"items":{"anyOf":[{"$ref":"#/$defs/ProtocolConnect"},{"$ref":"#/$defs/ProtocolMasque"}],"discriminator":{"mapping":{"connect":"#/$defs/ProtocolConnect","masque":"#/$defs/ProtocolMasque"},"propertyName":"name"},"title":"Protocol"},"type":"array"}},"required":["protocols"],"title":"CountryWithCitiesAndServers","type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"165wq0rs0224c7jjhnmr1qunx","signature":"tmAO3-9nsNRSRtUi6Tl4tEyiKmzwuJFGEwpkXENf7BTPBrd0I0yLYQIs6glHQyIQN5yFsbroeEqJxHtuJs-HkJGKfoG7qYpbUDYfG8wQTEOahZV3kqUnTdPP3PKrd1YQ","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"165wq0rs0224c7jjhnmr1qunx","signature":"tmAO3-9nsNRSRtUi6Tl4tEyiKmzwuJFGEwpkXENf7BTPBrd0I0yLYQIs6glHQyIQN5yFsbroeEqJxHtuJs-HkJGKfoG7qYpbUDYfG8wQTEOahZV3kqUnTdPP3PKrd1YQ","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1f9vld6gnh1zq1oeqn1qwz829z","signature":"Dl-IssFdRxm2WDLcdCGtfHVEA35xE0c9HjsINudp1ijKUWdmriiGeB_zHVETfcusoUr23eVcwtlT-VYKfFIJp7nvAegLilnYCk4oATZ0AUoY0o8NiWa3w46pmlJaPgBM","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": false,
+    "required": false
+  },
+  "bucket": "main-preview",
+  "displayFields": [
+    "name",
+    "code"
+  ],
+  "id": "basti-firefox-vpn-test-serverlist",
+  "last_modified": 1796169653302,
+  "schema": {
+    "$defs": {
+      "ProtocolConnect": {
+        "additionalProperties": false,
+        "properties": {
+          "host": {
+            "type": "string"
+          },
+          "name": {
+            "const": "connect",
+            "default": "connect"
+          },
+          "port": {
+            "maximum": 65535,
+            "minimum": 1,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "name",
+          "host",
+          "port"
+        ],
+        "title": "connect",
+        "type": "object"
+      },
+      "ProtocolMasque": {
+        "additionalProperties": false,
+        "properties": {
+          "host": {
+            "type": "string"
+          },
+          "name": {
+            "const": "masque",
+            "default": "masque"
+          },
+          "port": {
+            "maximum": 65535,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "templateString": {
+            "default": ".well-known/masque/udp/{target_host}/{target_port}",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "host",
+          "port",
+          "templateString"
+        ],
+        "title": "masque",
+        "type": "object"
+      }
+    },
+    "$id": "CountryWithCitiesAndServers.json",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "additionalProperties": true,
+    "properties": {
+      "protocols": {
+        "items": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ProtocolConnect"
+            },
+            {
+              "$ref": "#/$defs/ProtocolMasque"
+            }
+          ],
+          "discriminator": {
+            "mapping": {
+              "connect": "#/$defs/ProtocolConnect",
+              "masque": "#/$defs/ProtocolMasque"
+            },
+            "propertyName": "name"
+          },
+          "title": "Protocol"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "protocols"
+    ],
+    "title": "CountryWithCitiesAndServers",
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "165wq0rs0224c7jjhnmr1qunx",
+    "signature": "tmAO3-9nsNRSRtUi6Tl4tEyiKmzwuJFGEwpkXENf7BTPBrd0I0yLYQIs6glHQyIQN5yFsbroeEqJxHtuJs-HkJGKfoG7qYpbUDYfG8wQTEOahZV3kqUnTdPP3PKrd1YQ",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "165wq0rs0224c7jjhnmr1qunx",
+      "signature": "tmAO3-9nsNRSRtUi6Tl4tEyiKmzwuJFGEwpkXENf7BTPBrd0I0yLYQIs6glHQyIQN5yFsbroeEqJxHtuJs-HkJGKfoG7qYpbUDYfG8wQTEOahZV3kqUnTdPP3PKrd1YQ",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "1f9vld6gnh1zq1oeqn1qwz829z",
+      "signature": "Dl-IssFdRxm2WDLcdCGtfHVEA35xE0c9HjsINudp1ijKUWdmriiGeB_zHVETfcusoUr23eVcwtlT-VYKfFIJp7nvAegLilnYCk4oATZ0AUoY0o8NiWa3w46pmlJaPgBM",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
