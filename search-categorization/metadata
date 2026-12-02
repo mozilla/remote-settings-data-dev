@@ -1,1 +1,141 @@
-{"attachment":{"enabled":true,"required":false},"bucket":"main-preview","displayFields":["filename","version","includeRegions","excludeRegions","isDefault"],"flags":["startup"],"id":"search-categorization","last_modified":1796169661105,"schema":{"properties":{"attachment":{"additionalProperties":false,"description":"Information about the attached file.","properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"location":{"title":"URL","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"original":{"additionalProperties":false,"properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"size":{"title":"Size (bytes)","type":"number"}},"title":"Pre-gzipped file","type":"object"},"size":{"title":"Size (bytes)","type":"number"}},"title":"The attachment itself","type":"object"},"excludeRegions":{"description":"A list of regions restricted from accessing the attached file.","items":{"pattern":"^[A-Z]+$","type":"string"},"title":"Exclude Regions","type":"array"},"filename":{"title":"filename","type":"string"},"includeRegions":{"description":"A list of regions granted access to the attached file.","items":{"pattern":"^[A-Z]+$","type":"string"},"title":"Include Regions","type":"array"},"isDefault":{"description":"The attached file should be used by default for all regions without a matching\nattachment.","title":"Is Default","type":"boolean"},"version":{"description":"Version number of the attachment.","title":"version","type":"number"}},"required":["filename","version"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"27di79rmk20j6t8cyd73339fu","signature":"QjcSW13a-qXH1lCBrx98mI1FjezE0RJpx_aTmhtiuD8-MLqAgEhW-qV7wYZqXSXlJ9Yaj5bi18W7FMGGmG79BWF63TazB0fZb-ZK9Oa3WNsXj1Bukvit2jk_8SsIQ-V0","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"27di79rmk20j6t8cyd73339fu","signature":"QjcSW13a-qXH1lCBrx98mI1FjezE0RJpx_aTmhtiuD8-MLqAgEhW-qV7wYZqXSXlJ9Yaj5bi18W7FMGGmG79BWF63TazB0fZb-ZK9Oa3WNsXj1Bukvit2jk_8SsIQ-V0","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"ab8k8jwjm4ikhdls2tnllmed","signature":"LC3WqHuc0S0II4KKbJIZWSxJMjQs7o-h9EWpb3ErL-tfmg77PLeO1D6Tyds3CxITJLFr_xu6KpvI9R7QiQCyctKtpchRC0ZRN6suhOXiKy6zAyRrSpq5hIFbwIGkf2xW","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": true,
+    "required": false
+  },
+  "bucket": "main-preview",
+  "displayFields": [
+    "filename",
+    "version",
+    "includeRegions",
+    "excludeRegions",
+    "isDefault"
+  ],
+  "flags": [
+    "startup"
+  ],
+  "id": "search-categorization",
+  "last_modified": 1796169661105,
+  "schema": {
+    "properties": {
+      "attachment": {
+        "additionalProperties": false,
+        "description": "Information about the attached file.",
+        "properties": {
+          "filename": {
+            "title": "Filename",
+            "type": "string"
+          },
+          "hash": {
+            "title": "Hash",
+            "type": "string"
+          },
+          "location": {
+            "title": "URL",
+            "type": "string"
+          },
+          "mimetype": {
+            "title": "MIME type",
+            "type": "string"
+          },
+          "original": {
+            "additionalProperties": false,
+            "properties": {
+              "filename": {
+                "title": "Filename",
+                "type": "string"
+              },
+              "hash": {
+                "title": "Hash",
+                "type": "string"
+              },
+              "mimetype": {
+                "title": "MIME type",
+                "type": "string"
+              },
+              "size": {
+                "title": "Size (bytes)",
+                "type": "number"
+              }
+            },
+            "title": "Pre-gzipped file",
+            "type": "object"
+          },
+          "size": {
+            "title": "Size (bytes)",
+            "type": "number"
+          }
+        },
+        "title": "The attachment itself",
+        "type": "object"
+      },
+      "excludeRegions": {
+        "description": "A list of regions restricted from accessing the attached file.",
+        "items": {
+          "pattern": "^[A-Z]+$",
+          "type": "string"
+        },
+        "title": "Exclude Regions",
+        "type": "array"
+      },
+      "filename": {
+        "title": "filename",
+        "type": "string"
+      },
+      "includeRegions": {
+        "description": "A list of regions granted access to the attached file.",
+        "items": {
+          "pattern": "^[A-Z]+$",
+          "type": "string"
+        },
+        "title": "Include Regions",
+        "type": "array"
+      },
+      "isDefault": {
+        "description": "The attached file should be used by default for all regions without a matching\nattachment.",
+        "title": "Is Default",
+        "type": "boolean"
+      },
+      "version": {
+        "description": "Version number of the attachment.",
+        "title": "version",
+        "type": "number"
+      }
+    },
+    "required": [
+      "filename",
+      "version"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "27di79rmk20j6t8cyd73339fu",
+    "signature": "QjcSW13a-qXH1lCBrx98mI1FjezE0RJpx_aTmhtiuD8-MLqAgEhW-qV7wYZqXSXlJ9Yaj5bi18W7FMGGmG79BWF63TazB0fZb-ZK9Oa3WNsXj1Bukvit2jk_8SsIQ-V0",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "27di79rmk20j6t8cyd73339fu",
+      "signature": "QjcSW13a-qXH1lCBrx98mI1FjezE0RJpx_aTmhtiuD8-MLqAgEhW-qV7wYZqXSXlJ9Yaj5bi18W7FMGGmG79BWF63TazB0fZb-ZK9Oa3WNsXj1Bukvit2jk_8SsIQ-V0",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "ab8k8jwjm4ikhdls2tnllmed",
+      "signature": "LC3WqHuc0S0II4KKbJIZWSxJMjQs7o-h9EWpb3ErL-tfmg77PLeO1D6Tyds3CxITJLFr_xu6KpvI9R7QiQCyctKtpchRC0ZRN6suhOXiKy6zAyRrSpq5hIFbwIGkf2xW",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
