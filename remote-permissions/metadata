@@ -1,1 +1,94 @@
-{"attachment":{"enabled":false,"required":false},"bucket":"main","displayFields":["origin","type","capability"],"flags":["startup"],"id":"remote-permissions","last_modified":1796169659772,"schema":{"properties":{"capability":{"anyOf":[{"enum":[0,1,2,3],"title":"Default Values","type":"number"},{"title":"Custom Value","type":"number"}],"description":"Value of the permission. Most permission types only use the default set of\nvalues, but a few (like 'https-only-load-insecure') also use other values.","title":"Value"},"filter_expression":{"description":"A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how","pattern":"^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$","title":"Filter Expression","type":"string"},"origin":{"description":"Origin for which this permission should be set. For example https://example.com.\nDoes not need to include OA, as permissions will be set for both normal and\nprivate browsing automatically.","title":"Origin","type":"string"},"type":{"description":"Type of the permission. For example 'cookie', 'geo' or\n'https-only-load-insecure'.","title":"Type","type":"string"}},"required":["origin","type","capability"],"title":"Permission","type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"2wai0wtpgcjqeeaztw8ac35hc","signature":"fGdMl9C9h4vsQIiOi9N97C2p_qUNe7r6GSyQyP7ZHWrBNt4qXuhgf6yTVlDiGeudSQs3oCTTqHMCRjmajPryOPwPGp2Mhh83SQPTbWlC_eKT6RzgrbzJ5wI8RUBuYvd2","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"2wai0wtpgcjqeeaztw8ac35hc","signature":"fGdMl9C9h4vsQIiOi9N97C2p_qUNe7r6GSyQyP7ZHWrBNt4qXuhgf6yTVlDiGeudSQs3oCTTqHMCRjmajPryOPwPGp2Mhh83SQPTbWlC_eKT6RzgrbzJ5wI8RUBuYvd2","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"3itsoq3k88abl2kfa3tm6enak8","signature":"B2dG5_TXLGOER3Kf_4z1bASsbuN_N6dAJCkdSB7pneB76oVDo28J1ldGM_RF3s-Iw1YFUmN-XwuHJDfmsbQk5rWN4aSeakzsJ1n1SFf0dtjgTAasI337kEU3voLkK0Hh","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": false,
+    "required": false
+  },
+  "bucket": "main",
+  "displayFields": [
+    "origin",
+    "type",
+    "capability"
+  ],
+  "flags": [
+    "startup"
+  ],
+  "id": "remote-permissions",
+  "last_modified": 1796169659772,
+  "schema": {
+    "properties": {
+      "capability": {
+        "anyOf": [
+          {
+            "enum": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "title": "Default Values",
+            "type": "number"
+          },
+          {
+            "title": "Custom Value",
+            "type": "number"
+          }
+        ],
+        "description": "Value of the permission. Most permission types only use the default set of\nvalues, but a few (like 'https-only-load-insecure') also use other values.",
+        "title": "Value"
+      },
+      "filter_expression": {
+        "description": "A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how",
+        "pattern": "^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$",
+        "title": "Filter Expression",
+        "type": "string"
+      },
+      "origin": {
+        "description": "Origin for which this permission should be set. For example https://example.com.\nDoes not need to include OA, as permissions will be set for both normal and\nprivate browsing automatically.",
+        "title": "Origin",
+        "type": "string"
+      },
+      "type": {
+        "description": "Type of the permission. For example 'cookie', 'geo' or\n'https-only-load-insecure'.",
+        "title": "Type",
+        "type": "string"
+      }
+    },
+    "required": [
+      "origin",
+      "type",
+      "capability"
+    ],
+    "title": "Permission",
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "2wai0wtpgcjqeeaztw8ac35hc",
+    "signature": "fGdMl9C9h4vsQIiOi9N97C2p_qUNe7r6GSyQyP7ZHWrBNt4qXuhgf6yTVlDiGeudSQs3oCTTqHMCRjmajPryOPwPGp2Mhh83SQPTbWlC_eKT6RzgrbzJ5wI8RUBuYvd2",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "2wai0wtpgcjqeeaztw8ac35hc",
+      "signature": "fGdMl9C9h4vsQIiOi9N97C2p_qUNe7r6GSyQyP7ZHWrBNt4qXuhgf6yTVlDiGeudSQs3oCTTqHMCRjmajPryOPwPGp2Mhh83SQPTbWlC_eKT6RzgrbzJ5wI8RUBuYvd2",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "3itsoq3k88abl2kfa3tm6enak8",
+      "signature": "B2dG5_TXLGOER3Kf_4z1bASsbuN_N6dAJCkdSB7pneB76oVDo28J1ldGM_RF3s-Iw1YFUmN-XwuHJDfmsbQk5rWN4aSeakzsJ1n1SFf0dtjgTAasI337kEU3voLkK0Hh",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
