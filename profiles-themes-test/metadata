@@ -1,1 +1,88 @@
-{"attachment":{"enabled":false,"required":false},"bucket":"main-preview","displayFields":["id"],"id":"profiles-themes-test","last_modified":1796169659224,"schema":{"properties":{"colors":{"properties":{"chromeColor":{"title":"The chromeColor of the theme","type":"string"},"contentColor":{"title":"The content background color of the theme","type":"string"},"toolbarColor":{"title":"The toolbarColor of the theme","type":"string"}},"required":["chromeColor","toolbarColor","contentColor"],"title":"The colors of the theme. Seen in about:editprofile","type":"object"},"dataL10nId":{"title":"The dataL10nId of the name of the theme","type":"string"},"downloadURL":{"title":"The download link of the theme","type":"string"},"themeId":{"title":"The id of the theme","type":"string"}},"required":["themeId","dataL10nId","colors"],"title":"Profiles Themes","type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"2jlh251x7qlvxi9gff076curz","signature":"3svRqRNyDKDmF0vTPaPrk3b5PLqsXjH2MgkCCT1MWWgwgmp5jssxi4GVaLbOI9cVGTU_caA43qZxGt2hq59Lhop7EIQTeKx5ITsnLn4PRGt1nnBY7T1YiXuIRNo7fXYi","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"2jlh251x7qlvxi9gff076curz","signature":"3svRqRNyDKDmF0vTPaPrk3b5PLqsXjH2MgkCCT1MWWgwgmp5jssxi4GVaLbOI9cVGTU_caA43qZxGt2hq59Lhop7EIQTeKx5ITsnLn4PRGt1nnBY7T1YiXuIRNo7fXYi","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"1mwisd9lda89azyj7nnq3r7mb","signature":"wT3xSanHRacMF3N3yTkCNCj1RKcYyE8wmPbcbQ1id6f1TabB0Xv8Ileq7f36_zploIKcdde-iulFySHQXdlyUmgz9gEofwWk1VgshnhjEy52pLUvjBO10VdCa41Hf-nW","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": false,
+    "required": false
+  },
+  "bucket": "main-preview",
+  "displayFields": [
+    "id"
+  ],
+  "id": "profiles-themes-test",
+  "last_modified": 1796169659224,
+  "schema": {
+    "properties": {
+      "colors": {
+        "properties": {
+          "chromeColor": {
+            "title": "The chromeColor of the theme",
+            "type": "string"
+          },
+          "contentColor": {
+            "title": "The content background color of the theme",
+            "type": "string"
+          },
+          "toolbarColor": {
+            "title": "The toolbarColor of the theme",
+            "type": "string"
+          }
+        },
+        "required": [
+          "chromeColor",
+          "toolbarColor",
+          "contentColor"
+        ],
+        "title": "The colors of the theme. Seen in about:editprofile",
+        "type": "object"
+      },
+      "dataL10nId": {
+        "title": "The dataL10nId of the name of the theme",
+        "type": "string"
+      },
+      "downloadURL": {
+        "title": "The download link of the theme",
+        "type": "string"
+      },
+      "themeId": {
+        "title": "The id of the theme",
+        "type": "string"
+      }
+    },
+    "required": [
+      "themeId",
+      "dataL10nId",
+      "colors"
+    ],
+    "title": "Profiles Themes",
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "2jlh251x7qlvxi9gff076curz",
+    "signature": "3svRqRNyDKDmF0vTPaPrk3b5PLqsXjH2MgkCCT1MWWgwgmp5jssxi4GVaLbOI9cVGTU_caA43qZxGt2hq59Lhop7EIQTeKx5ITsnLn4PRGt1nnBY7T1YiXuIRNo7fXYi",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "2jlh251x7qlvxi9gff076curz",
+      "signature": "3svRqRNyDKDmF0vTPaPrk3b5PLqsXjH2MgkCCT1MWWgwgmp5jssxi4GVaLbOI9cVGTU_caA43qZxGt2hq59Lhop7EIQTeKx5ITsnLn4PRGt1nnBY7T1YiXuIRNo7fXYi",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "1mwisd9lda89azyj7nnq3r7mb",
+      "signature": "wT3xSanHRacMF3N3yTkCNCj1RKcYyE8wmPbcbQ1id6f1TabB0Xv8Ileq7f36_zploIKcdde-iulFySHQXdlyUmgz9gEofwWk1VgshnhjEy52pLUvjBO10VdCa41Hf-nW",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
