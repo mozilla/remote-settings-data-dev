@@ -1,1 +1,64 @@
-{"bucket":"main-preview","displayFields":["key_id","key_config"],"id":"safebrowsing-v5-rt-key","last_modified":1796169632229,"schema":{"additionalProperties":false,"description":"SafeBrowsing V5 real-time OHTTP key config, as served by Google.","properties":{"id":{"const":"latest","default":"latest","type":"string"},"key_config":{"description":"A single OHTTP Key Config (RFC 9458 Section 3.1, no length prefix), base64 encoded.","title":"Key Config","type":"string"},"key_id":{"description":"The 8-bit key identifier, parsed from the key config.","title":"Key ID","type":"integer"}},"required":["key_config","key_id"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"17s7p400uwoe01er1bfzf7d4sa","signature":"GK1rOqnJHgxbTNnAQy8c2-NV-HGprhPxj5Fblbp6d1SEX8pAX7Eikoh0c16E2Z1QEy2v9KpqgotizWh8KjHebAg_97-9F4NDKNUn9HdwHy1SbY59WhUZ-d3FtEYqo6Z8","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"17s7p400uwoe01er1bfzf7d4sa","signature":"GK1rOqnJHgxbTNnAQy8c2-NV-HGprhPxj5Fblbp6d1SEX8pAX7Eikoh0c16E2Z1QEy2v9KpqgotizWh8KjHebAg_97-9F4NDKNUn9HdwHy1SbY59WhUZ-d3FtEYqo6Z8","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"jpal8ju6ntsb1k7ic81b928ia","signature":"a7m-MJS_CQkOnJJnpWE25sKBXhIlGJXFX9NLUpn4_T864BYatgGxi-Nu8yPlYK1TtvKW8raMg443gd8vfrYq3qATKWMEMtCJ7I-pv3u0aKnnR7PgwShmoVwLxmjqiaJs","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}]}
+{
+  "bucket": "main-preview",
+  "displayFields": [
+    "key_id",
+    "key_config"
+  ],
+  "id": "safebrowsing-v5-rt-key",
+  "last_modified": 1796169632229,
+  "schema": {
+    "additionalProperties": false,
+    "description": "SafeBrowsing V5 real-time OHTTP key config, as served by Google.",
+    "properties": {
+      "id": {
+        "const": "latest",
+        "default": "latest",
+        "type": "string"
+      },
+      "key_config": {
+        "description": "A single OHTTP Key Config (RFC 9458 Section 3.1, no length prefix), base64 encoded.",
+        "title": "Key Config",
+        "type": "string"
+      },
+      "key_id": {
+        "description": "The 8-bit key identifier, parsed from the key config.",
+        "title": "Key ID",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "key_config",
+      "key_id"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "17s7p400uwoe01er1bfzf7d4sa",
+    "signature": "GK1rOqnJHgxbTNnAQy8c2-NV-HGprhPxj5Fblbp6d1SEX8pAX7Eikoh0c16E2Z1QEy2v9KpqgotizWh8KjHebAg_97-9F4NDKNUn9HdwHy1SbY59WhUZ-d3FtEYqo6Z8",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "17s7p400uwoe01er1bfzf7d4sa",
+      "signature": "GK1rOqnJHgxbTNnAQy8c2-NV-HGprhPxj5Fblbp6d1SEX8pAX7Eikoh0c16E2Z1QEy2v9KpqgotizWh8KjHebAg_97-9F4NDKNUn9HdwHy1SbY59WhUZ-d3FtEYqo6Z8",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "jpal8ju6ntsb1k7ic81b928ia",
+      "signature": "a7m-MJS_CQkOnJJnpWE25sKBXhIlGJXFX9NLUpn4_T864BYatgGxi-Nu8yPlYK1TtvKW8raMg443gd8vfrYq3qATKWMEMtCJ7I-pv3u0aKnnR7PgwShmoVwLxmjqiaJs",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ]
+}
