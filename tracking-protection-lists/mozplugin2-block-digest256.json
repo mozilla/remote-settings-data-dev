@@ -1,1 +1,19 @@
-{"Categories":[],"Checksum":"d4cad8803b1ff95c0eb8d83a57c025d70f9cbeb9a551492d64168fb7d00eeb8f","ExcludedCategories":[],"Name":"mozplugin2-block-digest256","Type":"Plugin","Version":1771924182,"attachment":{"filename":"mozplugin2-block-digest256","hash":"cf68531ab984b24be4e4d09eecab10cb623f87d114bdb58f4e5818b6c19e45e8","location":"main-workspace/tracking-protection-lists/b6e8b662-b23d-4c29-82ba-008bcb9bf649","mimetype":"text/plain","size":4245},"filter_expression":"env.version|versionCompare(\"149.0a1\") >= 0","id":"mozplugin2-block-digest256","last_modified":1771924862719,"schema":1771924212191}
+{
+  "Categories": [],
+  "Checksum": "d4cad8803b1ff95c0eb8d83a57c025d70f9cbeb9a551492d64168fb7d00eeb8f",
+  "ExcludedCategories": [],
+  "Name": "mozplugin2-block-digest256",
+  "Type": "Plugin",
+  "Version": 1771924182,
+  "attachment": {
+    "filename": "mozplugin2-block-digest256",
+    "hash": "cf68531ab984b24be4e4d09eecab10cb623f87d114bdb58f4e5818b6c19e45e8",
+    "location": "main-workspace/tracking-protection-lists/b6e8b662-b23d-4c29-82ba-008bcb9bf649",
+    "mimetype": "text/plain",
+    "size": 4245
+  },
+  "filter_expression": "env.version|versionCompare(\"149.0a1\") >= 0",
+  "id": "mozplugin2-block-digest256",
+  "last_modified": 1771924862719,
+  "schema": 1771924212191
+}

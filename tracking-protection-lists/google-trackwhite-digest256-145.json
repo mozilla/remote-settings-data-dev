@@ -1,1 +1,19 @@
-{"Categories":[],"Checksum":"cbd77c1352235f2c212c289c27d6684ea59f61953c2b2d2eb28988b9141e0cf0","ExcludedCategories":[],"Name":"google-trackwhite-digest256","Type":"Entity","Version":1796173805,"attachment":{"filename":"google-trackwhite-digest256","hash":"5875eb89e739ea97f55d66429521595422d01fd76045aa42f8a38797b3fbbb36","location":"main-workspace/tracking-protection-lists/20261202011617--google-trackwhite-digest256-145--4978c382-92a5-4fab-8602-61ab7f612052","mimetype":"text/plain","size":1463768},"filter_expression":"env.version|versionCompare(\"145.0a1\") <= 0","id":"google-trackwhite-digest256-145","last_modified":1796174258860,"schema":1796174175339}
+{
+  "Categories": [],
+  "Checksum": "cbd77c1352235f2c212c289c27d6684ea59f61953c2b2d2eb28988b9141e0cf0",
+  "ExcludedCategories": [],
+  "Name": "google-trackwhite-digest256",
+  "Type": "Entity",
+  "Version": 1796173805,
+  "attachment": {
+    "filename": "google-trackwhite-digest256",
+    "hash": "5875eb89e739ea97f55d66429521595422d01fd76045aa42f8a38797b3fbbb36",
+    "location": "main-workspace/tracking-protection-lists/20261202011617--google-trackwhite-digest256-145--4978c382-92a5-4fab-8602-61ab7f612052",
+    "mimetype": "text/plain",
+    "size": 1463768
+  },
+  "filter_expression": "env.version|versionCompare(\"145.0a1\") <= 0",
+  "id": "google-trackwhite-digest256-145",
+  "last_modified": 1796174258860,
+  "schema": 1796174175339
+}
