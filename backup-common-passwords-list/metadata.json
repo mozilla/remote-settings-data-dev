@@ -1,1 +1,41 @@
-{"attachment":{"enabled":true,"required":true},"bucket":"main","displayFields":["attachment.filename"],"id":"backup-common-passwords-list","last_modified":1796169661326,"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"10kmpdvukuz8l1r258kk8a223i","signature":"O59KZJgYatoenLMhzs1XMJsfoLigGpdbz2HCUq8Ftaw3O4z5bYsJd9vm7URPm_DwNXPG7mKS9o6qUVru8yY4il9yI_wkK-f7PuYJyDkY5OLGfucBxdcNAMaD_-KHcVum","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"10kmpdvukuz8l1r258kk8a223i","signature":"O59KZJgYatoenLMhzs1XMJsfoLigGpdbz2HCUq8Ftaw3O4z5bYsJd9vm7URPm_DwNXPG7mKS9o6qUVru8yY4il9yI_wkK-f7PuYJyDkY5OLGfucBxdcNAMaD_-KHcVum","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"dx3t13j9yvvd3685d0ugr1lvg","signature":"mBHMBmZOqdPnPFbyn9ZZiUaBYmhIJvAQV21YdBlR7Tu7dxMzUZYj3_yjCLhl7ZHyuC3kVys-Ue3vEF-tlgwztsahb5kpPhLD4td6IiklyxoycE1vff3hvdWjcka24Zl4","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}]}
+{
+  "attachment": {
+    "enabled": true,
+    "required": true
+  },
+  "bucket": "main",
+  "displayFields": [
+    "attachment.filename"
+  ],
+  "id": "backup-common-passwords-list",
+  "last_modified": 1796169661326,
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "10kmpdvukuz8l1r258kk8a223i",
+    "signature": "O59KZJgYatoenLMhzs1XMJsfoLigGpdbz2HCUq8Ftaw3O4z5bYsJd9vm7URPm_DwNXPG7mKS9o6qUVru8yY4il9yI_wkK-f7PuYJyDkY5OLGfucBxdcNAMaD_-KHcVum",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "10kmpdvukuz8l1r258kk8a223i",
+      "signature": "O59KZJgYatoenLMhzs1XMJsfoLigGpdbz2HCUq8Ftaw3O4z5bYsJd9vm7URPm_DwNXPG7mKS9o6qUVru8yY4il9yI_wkK-f7PuYJyDkY5OLGfucBxdcNAMaD_-KHcVum",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "dx3t13j9yvvd3685d0ugr1lvg",
+      "signature": "mBHMBmZOqdPnPFbyn9ZZiUaBYmhIJvAQV21YdBlR7Tu7dxMzUZYj3_yjCLhl7ZHyuC3kVys-Ue3vEF-tlgwztsahb5kpPhLD4td6IiklyxoycE1vff3hvdWjcka24Zl4",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ]
+}
