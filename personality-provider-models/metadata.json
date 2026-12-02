@@ -1,1 +1,38 @@
-{"attachment":{"enabled":true,"required":false},"bucket":"main-preview","id":"personality-provider-models","last_modified":1796169676874,"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"352mgfhm5342w305d7s88jydof","signature":"si8EWY7EQCKkdkUS72JDyUqGgGxCWXZb1C4VCMq3JZgmuF5LN3nvymyoTTO73h-MGgR59-nO82ddJHUXAh_UFKLZ8fUgri1dfB-qGfD_QdeNBL-rXP53MVW9zrv4luUE","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"352mgfhm5342w305d7s88jydof","signature":"si8EWY7EQCKkdkUS72JDyUqGgGxCWXZb1C4VCMq3JZgmuF5LN3nvymyoTTO73h-MGgR59-nO82ddJHUXAh_UFKLZ8fUgri1dfB-qGfD_QdeNBL-rXP53MVW9zrv4luUE","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb","ref":"o8tkak3v493j1cennicovj3rm","signature":"C1Nzb6-ZbqNFuGJbY57I3Ukm-qlFFcePP6gMEjfpJtTVFWJOh6Jrv2HoRFxuyRJNaz7767C6z5brL2icQr7blZL8cHEuXuaqMrwFfTmMiUbGIUawZpS9wXjrQZj_qlcM","signer_id":"cas_new_remote-settings","type":"contentsignaturepki","x5u":"https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"}]}
+{
+  "attachment": {
+    "enabled": true,
+    "required": false
+  },
+  "bucket": "main-preview",
+  "id": "personality-provider-models",
+  "last_modified": 1796169676874,
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+    "ref": "352mgfhm5342w305d7s88jydof",
+    "signature": "si8EWY7EQCKkdkUS72JDyUqGgGxCWXZb1C4VCMq3JZgmuF5LN3nvymyoTTO73h-MGgR59-nO82ddJHUXAh_UFKLZ8fUgri1dfB-qGfD_QdeNBL-rXP53MVW9zrv4luUE",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "352mgfhm5342w305d7s88jydof",
+      "signature": "si8EWY7EQCKkdkUS72JDyUqGgGxCWXZb1C4VCMq3JZgmuF5LN3nvymyoTTO73h-MGgR59-nO82ddJHUXAh_UFKLZ8fUgri1dfB-qGfD_QdeNBL-rXP53MVW9zrv4luUE",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
+      "ref": "o8tkak3v493j1cennicovj3rm",
+      "signature": "C1Nzb6-ZbqNFuGJbY57I3Ukm-qlFFcePP6gMEjfpJtTVFWJOh6Jrv2HoRFxuyRJNaz7767C6z5brL2icQr7blZL8cHEuXuaqMrwFfTmMiUbGIUawZpS9wXjrQZj_qlcM",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    }
+  ]
+}
