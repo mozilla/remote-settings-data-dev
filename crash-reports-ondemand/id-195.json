@@ -1,18 +1,11 @@
 {
-  "description": "gpu (Android release): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
+  "description": "gpu (Android release): libc.so | mozilla::WebGLContext::BindVertexArray",
   "hashes": [
-    "3c9c10b53eb3e855ef469888356e6513beea2f0f5da7e1490ed21c92651d8e49",
-    "2033f26a80b9f1a96efb48f9e88e477f1d1116cba765e9a6272c82d34b9e4f9c",
-    "f48bd59c6adf1ffee71ae37414e5b21bf2b09d89786dd0ce3a8843ec5c9fee69",
-    "38bd3c724964824dc5c7b9421be248acd39fc78201465654bcbe66c620f90cc7",
-    "7e47ca8da23d57e73cfd915d8902a11635eab4960c9ccd0ec9ce1e50c522203f",
-    "85a5b5bfd0e4d73c388889d2e6b2e807db5bb43b3b43ee575aa027e743edca26",
-    "b4d2dcb144150cede4fc07c8a1b63853d0dde882907a3221e96d1f971d5892cb",
-    "894d3eaf5ae140c22e703d75c4744d6dafedba959a1c2c5053376116813242eb",
-    "86529d600441c2ef3d6376b8cfe669f00c5c091efb324a990fb04e0a06aba40c",
-    "67582bad5f3ba866f15c2d7013dc1cec3c9b7bf66c004979a2ccf86c664a4c0d"
+    "fa995c745d284b1c1b38f06ffe13a4f4ba452f8dd6599b6d74ced63a47f18f91",
+    "78d8655b051a1bf6fe79aa265a7e0d09c7b2d43a56c0e4ce9fa63940ad68ce0d",
+    "f8a124c70d64eabaf00790f876eea176ec8eaba7e60ae8d77a7dd9a3f4b6404e"
   ],
   "id": "id-195",
-  "last_modified": 1796201066234,
-  "schema": 1796200579473
+  "last_modified": 1796289243425,
+  "schema": 1796288769277
 }
