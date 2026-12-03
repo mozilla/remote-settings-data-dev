@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "fxmonitor-breaches",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "9062b92a-9ad6-4efd-7bdb-5ea3819fdd8e",
+      "last_modified": 1796256031135
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "remote-settings-dev.allizom.org",
@@ -153,13 +160,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "c5d56a7a-144c-737b-2b36-7caf40541abc",
       "last_modified": 1795546535544
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "fxmonitor-breaches",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "9062b92a-9ad6-4efd-7bdb-5ea3819fdd8e",
-      "last_modified": 1795219224563
     },
     {
       "bucket": "main",
@@ -2013,5 +2013,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796214922783
+  "timestamp": 1796256031135
 }
