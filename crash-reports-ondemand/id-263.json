@@ -1,9 +1,11 @@
 {
-  "description": "utility (Mac release): nsTArray_Impl<T>::~nsTArray_Impl | nsTArray<T>::~nsTArray | nsTArray<T>::~nsTArray | mozilla::UntypedManagedContainer::~UntypedManagedContainer",
+  "description": "utility (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
   "hashes": [
-    "702d1d84ad2d3aea0a838754c92d2271741a9eba630ce9742a069e3b70abb8b4"
+    "7e4a79b34d86cf152110a415fe90929bb545c6bd98f99240276e938d30d51e53",
+    "50397d82bc9c405fb54b2cdc2a420594846ef563ba7267c96a729c1c29475359",
+    "631eb6c4cc4682c359da0a464ad36c2c63ed74d3c819dfd1dca31ea24c12fd44"
   ],
   "id": "id-263",
-  "last_modified": 1796201067589,
-  "schema": 1796200696020
+  "last_modified": 1796289244784,
+  "schema": 1796288884301
 }
