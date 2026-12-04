@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "addons-approved-fxa",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "7eba06d8-e43e-c526-3edc-ffc397cde32b",
+      "last_modified": 1796368533063
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "addons-approved-fxa",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "2fa45b12-8945-e1ec-3d03-5e373f34bd1f",
+      "last_modified": 1796368532899
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "remote-settings-dev.allizom.org",
@@ -2013,5 +2027,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796366112370
+  "timestamp": 1796368533063
 }
