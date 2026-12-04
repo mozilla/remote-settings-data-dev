@@ -6,16 +6,16 @@
   "ExcludedCategories": [],
   "Name": "social-tracking-protection-linkedin-digest256",
   "Type": "Tracker",
-  "Version": 1796260206,
+  "Version": 1796346607,
   "attachment": {
     "filename": "social-tracking-protection-linkedin-digest256",
-    "hash": "d182e751582e8dd04aa5a656f10897014054bac833347cccca218b567444d188",
-    "location": "main-workspace/tracking-protection-lists/20261203011043--social-tracking-protection-linkedin-digest256--286b0465-98fe-41dd-903c-14d2e266cf0d",
+    "hash": "3beb2b4508580222a340ad557541941cf4fa998fd7bc6c4fa5a37be445adf14e",
+    "location": "main-workspace/tracking-protection-lists/20261204011045--social-tracking-protection-linkedin-digest256--18b08d2d-2a62-4522-a88b-1db1b9f302b7",
     "mimetype": "text/plain",
     "size": 148
   },
   "filter_expression": "env.version|versionCompare(\"161.0a1\") >= 0",
   "id": "social-tracking-protection-linkedin-digest256",
-  "last_modified": 1796260637550,
-  "schema": 1796260241725
+  "last_modified": 1796347048276,
+  "schema": 1796346643529
 }
