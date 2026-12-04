@@ -1,9 +1,10 @@
 {
-  "description": "main (Mac beta): AsyncShutdownTimeout | Places Connection shutdown | PlacesUtils read-only connection closing as part of Places shutdown",
+  "description": "main (Mac nightly): AsyncShutdownTimeout | IOUtils: waiting for profileBeforeChange IO to complete | CrashMonitor: Writing notifications to file after receiving profile-before-change and awaiting all checkpoints written",
   "hashes": [
-    "c91fe0afddaa9beefbd09b0a422dcdb01dbdc976f904c5687cdac436200fdd20"
+    "9cd4e054ed94215282e78de868947f00b5059837b7f7fe3ce6da4e5d7f1bec68",
+    "fb9a3146d5383105ef4786ed4ca4a24378c6d754dfb337a771aa07ca7e26fcb7"
   ],
   "id": "id-397",
-  "last_modified": 1796289242070,
-  "schema": 1796289112505
+  "last_modified": 1796380994814,
+  "schema": 1796380896267
 }
