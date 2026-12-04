@@ -1,13 +1,9 @@
 {
-  "description": "gpu (Windows nightly): amdh264enc64.dll | mozilla::MFTEncoder::SendMFTMessage",
+  "description": "rdd (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
   "hashes": [
-    "8c8532fa796d85f7ee251afeac6f631434d26963cead74fdf740b9054f61cb0c",
-    "c633d9b41442498862526b979a355b660cb44fb481c8725af17f3c82234d8a9b",
-    "f6428f2074a60ea2eb100c030d0c19186ecdd21d47d02505b38a2665529255cb",
-    "60285da78f922df8c875014c46e8bbe9fc1f706d78820e916e7fa1570adcebac",
-    "8d5a28d24d99f46bbe28f8fc57d6805e4c7b701e03ceaecb4af5fdeea27520f3"
+    "ffcc1372ef3eb90791cc72c3875bbdff16d500ce07db840eb2a44c2172c1b120"
   ],
   "id": "id-449",
-  "last_modified": 1796289245570,
-  "schema": 1796289201908
+  "last_modified": 1796380999351,
+  "schema": 1796380983481
 }
