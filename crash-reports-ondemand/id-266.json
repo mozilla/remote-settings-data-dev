@@ -1,11 +1,9 @@
 {
-  "description": "utility (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
+  "description": "gpu (Linux release): <mozglue_static::panic_hook as core::ops::function::FnOnce<>>::call_once",
   "hashes": [
-    "50397d82bc9c405fb54b2cdc2a420594846ef563ba7267c96a729c1c29475359",
-    "5e84325fe8fd557a3ad054d4a7889cdcba816dacbc063930f6f724d56696483a",
-    "7e4a79b34d86cf152110a415fe90929bb545c6bd98f99240276e938d30d51e53"
+    "aef7096e92f743aedd9d71bba0a3c9bf21e0be0760e531e7476411a9f6b4120b"
   ],
   "id": "id-266",
-  "last_modified": 1796380999954,
-  "schema": 1796380672742
+  "last_modified": 1796461430349,
+  "schema": 1796461073757
 }
