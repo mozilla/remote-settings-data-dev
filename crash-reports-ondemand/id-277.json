@@ -1,9 +1,9 @@
 {
-  "description": "utility (Mac release): malloc_zone_pressure_relief | malloc_memory_event_handler | _dispatch_lane_serial_drain",
+  "description": "content (Mac nightly): arena_t::DallocRun | arena_t::DallocLarge | arena_dalloc | BaseAllocator::free | MozJemalloc::free | PageFree",
   "hashes": [
-    "1c7e174d13fe1076d3c9c4429d5d18cd3e91a1157cef2f3e50a87509e502641d"
+    "719e4306795f02942ef3b37ce9642584512aeefbe9306337f14900c69f6b2c9a"
   ],
   "id": "id-277",
-  "last_modified": 1796461426642,
-  "schema": 1796461092607
+  "last_modified": 1796546634382,
+  "schema": 1796546321507
 }

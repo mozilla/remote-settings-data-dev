@@ -1,10 +1,11 @@
 {
-  "description": "gpu (Android beta): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::ipc::BigBuffer>::Read | _ZN3IPC9ReadParamIN7mozilla3ipc9BigBufferEEENS_10ReadResultIu11__remove_cvIT_EXoosr3stdE26is_default_constructible_vIS6_Eclsr6detailE40HasDeprecatedReadParamPrivateConst...",
+  "description": "gpu (Android nightly): mozilla::gl::GLBlitHelper::CreateDrawBlitProg",
   "hashes": [
-    "29cd13663d41f187b364e5cf565c37bee7d3a0aa256ac26edc429fc066ca1c3b",
-    "2d620021269fecca2e48d7dbe707b7e4036414595957ae0115786aae93c8caeb"
+    "a2e22cfeea94419294e02a9ce4b0d4cce7f7149707855f8a838c27f7bb9b1827",
+    "af7adb4093a131f34493ed49ba234fa90e7de065b83480c476976aaf4b13138b",
+    "5f10b73e6e14c7bae8954ef905e3bb9b19263a52497a0c5b3309cfebdb6137e5"
   ],
   "id": "id-387",
-  "last_modified": 1796461427839,
-  "schema": 1796461301404
+  "last_modified": 1796546637156,
+  "schema": 1796546513433
 }
