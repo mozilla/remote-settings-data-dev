@@ -1,10 +1,11 @@
 {
-  "description": "content (Linux nightly): arena_dalloc | BaseAllocator::free | MozJemalloc::free | PageFree",
+  "description": "gpu (Windows nightly): OOM | large | xul.dll | BaseThreadInitThunk",
   "hashes": [
-    "343bb0cf4cb5dcfa1c1bf1716fc3ad0a4b3adcf339c2b95c5d7e24175e46041e",
-    "de77802837e7385ed39776481d6225a53523a7ea62b93a8dc0b6a67f60636f82"
+    "0b0d138d8dc1ebc1fd453c33b3e32f4402f20cc26c51f0e8ee2883625c8b27b9",
+    "4d69b6c810e68c4dcc7c7c0130a1607c8d11e511ecacae56a7756d097e17da1e",
+    "2cbc1b0ee57aca69da93c169f92a2b978c5daa1d2b5a70243fda32fc20d5e867"
   ],
   "id": "id-239",
-  "last_modified": 1796461430240,
-  "schema": 1796461027266
+  "last_modified": 1796546639635,
+  "schema": 1796546254874
 }

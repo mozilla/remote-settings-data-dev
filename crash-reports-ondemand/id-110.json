@@ -1,11 +1,14 @@
 {
-  "description": "content (Android nightly): js::frontend::ParseNode::getKind",
+  "description": "gpu (Android release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::ipc::BigBuffer>::Read | mozilla::detail::MaybeStorage<T>::~MaybeStorage",
   "hashes": [
-    "f5b91dbd8da3b00cbbdedb91ecf4434b3b088588b1ab09a5ff526290e2b9af3b",
-    "16a8a65d57e4f26740050c2dfa75905ca0f113783f7385309f3844bc0a9beedb",
-    "4f551f7cfb1ec467659e6dd906948f2b23b34724e1ff33f3db87aeeb9b30561e"
+    "240348e8b98d418488977ad7959ecfae2e14db7b386770fb5c7473b8d08c0181",
+    "bb00e597e8a29ba60645a2ab25769c989f23712d1d816fed9e1cf964dbe4210b",
+    "122b270a99b379bf5233e0bac7c69a3f9b1e0a42bc7cf825157b3cad13139172",
+    "eb483b420bf9875b0fa3d502d152615c6928bcb02341ee00730c15e348b844ef",
+    "cdcff1928d97f066ed41b16e68a983132215d33e4f829b392712a08147bae5b8",
+    "3e451fcd193fae118d43a053deee93eec31b63081b5f21b8ee9e954c71756e97"
   ],
   "id": "id-110",
-  "last_modified": 1796461430531,
-  "schema": 1796460801919
+  "last_modified": 1796546639885,
+  "schema": 1796546027082
 }

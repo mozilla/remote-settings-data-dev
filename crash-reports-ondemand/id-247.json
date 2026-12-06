@@ -1,10 +1,9 @@
 {
-  "description": "gpu (Mac beta): mozilla::layers::APZBridgeParent::APZBridgeParent",
+  "description": "plugin (Mac release): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | mozilla::gmp::PChromiumCDMChild::SendIncreaseShmemPoolSize",
   "hashes": [
-    "64e17fdd32d245240317b73ab1fd4c5e77986b7bf4d09dd70a1c30d0713b1a1b",
-    "241d96dde684516c666d988f074c8d00da1f18155d21ef09ae482518d64072ef"
+    "bcd533e1d2ed79fad7cf012177dae22cf637bb2448599d083c4b8b8dcb89e34a"
   ],
   "id": "id-247",
-  "last_modified": 1796461429910,
-  "schema": 1796461040751
+  "last_modified": 1796546639383,
+  "schema": 1796546268530
 }
