@@ -1,10 +1,15 @@
 {
-  "description": "gpu (Android beta): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::ipc::BigBuffer>::Read | _ZN3IPC9ReadParamIN7mozilla3ipc9BigBufferEEENS_10ReadResultIu11__remove_cvIT_EXoosr3stdE26is_default_constructible_vIS6_Eclsr6detailE40HasDeprecatedReadParamPrivateConst...",
+  "description": "content (Windows nightly): XPCJSContext::NewXPCJSContext",
   "hashes": [
-    "29cd13663d41f187b364e5cf565c37bee7d3a0aa256ac26edc429fc066ca1c3b",
-    "2d620021269fecca2e48d7dbe707b7e4036414595957ae0115786aae93c8caeb"
+    "6b479820e8f3eda824881c51f35f78570d1b205df3f62045aa4dcc9910a2da79",
+    "8ef363377d639aa5377accf8ec77b25a9dc7876c104d46c93308b891023c4598",
+    "e522c5cd74e2b6328d993f5584ba11209706d66a4970c350a531890f21da730e",
+    "679daa3caf66991722d233e13c3adf3b2ac3b71610108c56cf023a7fd7d2642b",
+    "e2f77b674805df0baf38fcc62639449d6592d47772918f56616482bf2848c83d",
+    "af99df3b95ad7d4e1f24fccecd6ddcbf387789536f6010f28b29c91ca5b35653",
+    "a08313372c40fef574ecaa6f924789dfb77dbcd69afb34128531629c404c90cf"
   ],
   "id": "id-111",
-  "last_modified": 1796546634304,
-  "schema": 1796546028787
+  "last_modified": 1796633008547,
+  "schema": 1796632410180
 }
