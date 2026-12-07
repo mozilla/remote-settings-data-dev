@@ -1,0 +1,14 @@
+{
+  "attachment": {
+    "filename": "data-wikipedia-en.json",
+    "hash": "7f6a1ba2d7f9e497ce32db23eb731afcd8d461d118c5edbb8aec0cbe01a35202",
+    "location": "main-workspace/quicksuggest-other/20261207202921--data-wikipedia-en--135cb234-625c-4880-bf76-1009c10ee85a.json",
+    "mimetype": "application/json",
+    "size": 3252933
+  },
+  "filter_expression": "env.locale in ['en-CA', 'en-GB', 'en-US']",
+  "id": "data-wikipedia-en",
+  "last_modified": 1796675506094,
+  "schema": 1796675359505,
+  "type": "wikipedia"
+}
