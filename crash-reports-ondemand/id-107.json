@@ -1,15 +1,17 @@
 {
-  "description": "gpu (Windows nightly): amdxx64.dll | delete",
+  "description": "content (Windows beta): OOM | unknown | js::AutoEnterOOMUnsafeRegion::crash_impl | mozilla::Variant<T>::extract | mozilla::Variant<T>::Variant | mozilla::Variant<T>::operator= | js::frontend::InputScope::operator=",
   "hashes": [
-    "cca27d799ff500b4d7ef4e324af230e9864f1ce3e73bd047d77dde48e2c24e50",
-    "06a65a21f06fd0bc50921bf9d485243f0fa3f51dddb02a6b85187db9211c86c7",
-    "915595555a81ab20364626ac4df95f925f0b8623f4f10e1373417755d35e38b4",
-    "f41512494747b7c7d501d28540e18bf06afbe7e9f7fbc066594a9959e976a8e9",
-    "edc71c889309e398c9916edb43d5bc436e75baed61a6f6d6b7d18f9b0197d559",
-    "61aa34fc72683c80b6c7300094fe8ee6843cbe3d9bf6b1f45a8fd272aed4149d",
-    "70b3554679ae9d8f0612db92bfbc0382c5960e5a64b0ca6ab2cb7bc1f73c257d"
+    "dc2623e085417807780621b33786de40e47b7fdd32e22c9a3dbd2f4240d6d540",
+    "512432872a5243cbf224a70c19e87459c7b659de4c5ab274fbf55a3640f05966",
+    "7264707cf6db4c741b99028d155e6bd11b33c41778a6b6368bdf5433143a79b1",
+    "a7b418b8a6921d213e51c9bb927a3f45669f8066c735383a20fdad8d81d6b4d2",
+    "212a041236db24d9941046823172bd71c76e2466c6974a4cb162b9774e734e87",
+    "bebb3a86c0fe2ffb73f36423b436aad7aeaf7bfc31274add73d650a5ce70a11d",
+    "8e4b62fee5812161cc85c3ba319dbafcc8f93218e419e2814c24521ca8d881de",
+    "45db42e0affa5a9ad84d3e82f5b831bdcebf8c5dbc776cbf8337333505f7fe5c",
+    "e487d1bca7f08513c032333c1d26358358d5f7e72302ff1288fb80e5cad17cd4"
   ],
   "id": "id-107",
-  "last_modified": 1796546639169,
-  "schema": 1796546022237
+  "last_modified": 1796633013443,
+  "schema": 1796632403239
 }

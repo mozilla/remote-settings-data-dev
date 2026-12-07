@@ -1,9 +1,11 @@
 {
-  "description": "utility (Mac release): NS_DispatchMemoryPressure",
+  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
   "hashes": [
-    "795434e49d718aae174106d9285eea8e8f1ab600480c1e00d0070643cfbfee8b"
+    "4fc4b57010ab676f92a028ed4f23db9d79fb436bc5fc0c036587824e51baad01",
+    "dadf1377fa46280c5d7cf2176b2885eafb62075367c3ae1ed9a1d2d2ad81fb8e",
+    "d3bed8b9b80fbc4961856cec73fea2169c461fd48cadbd119beb0fc043200dca"
   ],
   "id": "id-408",
-  "last_modified": 1796546639663,
-  "schema": 1796546548771
+  "last_modified": 1796633014084,
+  "schema": 1796632924386
 }
