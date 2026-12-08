@@ -1,10 +1,11 @@
 {
-  "description": "content (Android beta): mozilla::AudioCallbackDriver::OutputChannelCount",
+  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
   "hashes": [
-    "45512b1b3118fbfc5684847827ac014580b065d013d0e1fa917c087bacde04be",
-    "0c819f577aa9b6555141483cc6875dca2ae41a80c73188317f1a8e5b2230ed75"
+    "6cea380a4f26d17f79ef30026e8004e3277814d0e18ac4cef538e9cec577e1e3",
+    "49372d96e5929500bd696edb4c445859b950c4f19ff6474a65cbe96f9eb14590",
+    "d56a87acd531d769983f6f6ac5d85f6726c5d1d878d5f8f24407aca37f008519"
   ],
   "id": "id-088",
-  "last_modified": 1796633009613,
-  "schema": 1796632369684
+  "last_modified": 1796720013009,
+  "schema": 1796719362797
 }
