@@ -1,9 +1,11 @@
 {
-  "description": "content (Mac nightly): mozilla::MozPromise<T>::ThenValue<T>::DoResolveOrRejectInternal",
+  "description": "content (Android nightly): mozilla::Maybe<T>::ref | js::gc::GCRuntime::gcOptions",
   "hashes": [
-    "bd0a4001952079b5613303a7bbe4c8d021d203da5071c667b0c39e77799e6106"
+    "63397a6ae32c00dc11da467edcc45bf65da3f5c1fd1776cb61bcdde95aa076b1",
+    "1d993c471d0f7a0886c6a45fae0f3e079c45233d106545eda81d03970e54354d",
+    "2746af73e50d9961c6f34cb66b172f1abb627fe48965db6f1c6bfa2a6ea0c42f"
   ],
   "id": "id-392",
-  "last_modified": 1796633012846,
-  "schema": 1796632894810
+  "last_modified": 1796720014889,
+  "schema": 1796719909390
 }

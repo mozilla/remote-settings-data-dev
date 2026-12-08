@@ -1,9 +1,10 @@
 {
-  "description": "plugin (Mac release): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | mozilla::gmp::PChromiumCDMChild::SendIncreaseShmemPoolSize",
+  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::WritableStreamDefaultWriterEnsureReadyPromiseRejected",
   "hashes": [
-    "bcd533e1d2ed79fad7cf012177dae22cf637bb2448599d083c4b8b8dcb89e34a"
+    "739455cbdfa15eae4a2cee49945e6c01478293f54cab011ba59f117d08c82ebb",
+    "40eaa6a5d85a82aff97e33e8fa320cc0bb9c03d0d10cdde062b11d2843e03acb"
   ],
   "id": "id-233",
-  "last_modified": 1796633013382,
-  "schema": 1796632622315
+  "last_modified": 1796720015384,
+  "schema": 1796719624590
 }

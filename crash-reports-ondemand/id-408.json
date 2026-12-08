@@ -1,11 +1,14 @@
 {
-  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
+  "description": "gpu (Windows nightly): __delayLoadHelper2 | _tailMerge_user32.dll | nsAppShell::StaticCreateEventWindow",
   "hashes": [
-    "4fc4b57010ab676f92a028ed4f23db9d79fb436bc5fc0c036587824e51baad01",
-    "dadf1377fa46280c5d7cf2176b2885eafb62075367c3ae1ed9a1d2d2ad81fb8e",
-    "d3bed8b9b80fbc4961856cec73fea2169c461fd48cadbd119beb0fc043200dca"
+    "e8c3846ac2956670cb3e22b20561e845bef2c1425de078ee26608a41debf510b",
+    "967111ad186f69d7307a3f740db32e0cd4454dfb8f9b692164f022a4aac40b18",
+    "5926557efa238921927cc8f784a047fc63a025e3360f08303f948d2e1d6f5e89",
+    "a4775e236c9b39fd29bd69121c9c2b1f9d708e0e5d36152e3a79294e52d5d226",
+    "3af376bb79750c48e6d03f431e9f20b6056b463268e46ea6f61a7088259a3f5e",
+    "186bdde75e7dd1c38cb2cca5f0f3ff7200f00d814fb681d14d36edf18b410f67"
   ],
   "id": "id-408",
-  "last_modified": 1796633014084,
-  "schema": 1796632924386
+  "last_modified": 1796720015968,
+  "schema": 1796719936658
 }

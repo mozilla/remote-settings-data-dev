@@ -1,11 +1,10 @@
 {
-  "description": "content (Android beta): libc.so | mozilla::MonitorAutoLockBase<T>::Wait",
+  "description": "content (Mac nightly): js::gc::ChunkMarkBitmap::markIfUnmarkedThreadSafe",
   "hashes": [
-    "bf74c24d4fbb7846e25d1de51c25ca806e4c3514c655e6f6cc63e4483b7fac96",
-    "cb0949f91e6ee5e56e9b8cb98f1f81ad995bd1569c0a1ebe473516381e7393bc",
-    "9c83d1c4756af5c7f6c4d01e0cdc4f5dfe3d78e2d4c112036bdf5b37b9cb8a9d"
+    "ce20c8e2217c20925bf0aa389fbefff7914de40560a030c7b9790e579c06381f",
+    "5822e3da65ef5559b22fd482dd911bfad2ff2392bb029bb9dcf06280d756e69d"
   ],
   "id": "id-012",
-  "last_modified": 1796633013208,
-  "schema": 1796632238200
+  "last_modified": 1796720015227,
+  "schema": 1796719228798
 }

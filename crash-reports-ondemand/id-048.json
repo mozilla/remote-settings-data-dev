@@ -1,9 +1,21 @@
 {
-  "description": "content (Mac nightly): OOM | large | NS_ABORT_OOM | nsTArray_Impl<T>::AppendElementInternal<T> | nsTArray<T>::AppendElement<T> | mozilla::AnimationEventDispatcher::QueueEvent",
+  "description": "gpu (Windows nightly): igd12umd64.dll | CGraphicsCommandList::CopyBufferRegion_VariadicHelper<T>::Variadic_Thk",
   "hashes": [
-    "17272fcfe5d134b5d45d7b3b0cd0dd1be11010115ced9b25c55049f470c45c17"
+    "6c235af997e06356fc81266693d9f1ebd366455d456b4a8c88e32a4cd46900a3",
+    "f9b18dc848ca2b1b57ebf9d430c877ba2b564dc970c50bb7bee843253219680f",
+    "a8eb4158e163a38c6e8cc7b18ec780367cb9ff250af30c87c7bc6034b920ebb5",
+    "e328710007304a50e3c7bc6b4e8cdf984bf5ffe48156610aee5eec883a8677dc",
+    "c80aa2655362934f917fb6f8af6ff0ef5fef26dfb88050c3a9b6629d45dbaa77",
+    "34e77058f25e332bd097f742c194d254d36a6bfbd5e9ca00be9ee9a33909cb42",
+    "d44947f7e05ea5edc59fbda485a559a5a55f304480d31198014a20d275838dbe",
+    "39d1559098b8d5a2f6a417ffdbde06b001ac0d5a6001507a67d330fdf9cba265",
+    "73cfb7d320d56e7da1fa0bf04e77fc9e55dd5fbd4e1c72fe595a1b7e56fdf6d1",
+    "a01103a75f5598071ccb5b8d511359c92769a06e3dfc4186c2d810ca79919264",
+    "7228d7152913bca49102d0c45449e59caf5b0f7ab39cb6ab6de2a94c180b3412",
+    "ae37fbc102d2846438cd337044006c6f73859222015f193129c56c4ae05ab7e5",
+    "9a5c66761b31d2311f229d628cff7db6c104e79a2d4607614fc5bf08afdc29b6"
   ],
   "id": "id-048",
-  "last_modified": 1796633013651,
-  "schema": 1796632299564
+  "last_modified": 1796720015670,
+  "schema": 1796719291901
 }
