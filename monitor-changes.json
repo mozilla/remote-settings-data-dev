@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "vpn-serverlist",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "36a71ec0-b9a1-cf07-0678-a28d597c9801",
+      "last_modified": 1796841010634
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "vpn-serverlist",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "5f6b62a3-224a-1239-d21b-77f4352c5835",
+      "last_modified": 1796841010108
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "remote-settings-dev.allizom.org",
@@ -202,20 +216,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "c5d56a7a-144c-737b-2b36-7caf40541abc",
       "last_modified": 1795546535544
-    },
-    {
-      "bucket": "main",
-      "collection": "vpn-serverlist",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "36a71ec0-b9a1-cf07-0678-a28d597c9801",
-      "last_modified": 1795206610740
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "vpn-serverlist",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "5f6b62a3-224a-1239-d21b-77f4352c5835",
-      "last_modified": 1795206610343
     },
     {
       "bucket": "main",
@@ -2041,5 +2041,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796819712466
+  "timestamp": 1796841010634
 }
