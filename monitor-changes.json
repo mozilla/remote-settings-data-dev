@@ -2,6 +2,20 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "widget-generation",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "774fea94-3dcd-efd8-9fc5-1ce9df0f322e",
+      "last_modified": 1796851173085
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "widget-generation",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "c5d56a7a-144c-737b-2b36-7caf40541abc",
+      "last_modified": 1796851168624
+    },
+    {
+      "bucket": "main",
       "collection": "vpn-serverlist",
       "host": "remote-settings-dev.allizom.org",
       "id": "36a71ec0-b9a1-cf07-0678-a28d597c9801",
@@ -202,20 +216,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "b0aae6c1-27a0-9eac-c384-534005953497",
       "last_modified": 1795609257601
-    },
-    {
-      "bucket": "main",
-      "collection": "widget-generation",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "774fea94-3dcd-efd8-9fc5-1ce9df0f322e",
-      "last_modified": 1795546540583
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "widget-generation",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "c5d56a7a-144c-737b-2b36-7caf40541abc",
-      "last_modified": 1795546535544
     },
     {
       "bucket": "main",
@@ -2041,5 +2041,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796841010634
+  "timestamp": 1796851173085
 }
