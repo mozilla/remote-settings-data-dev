@@ -1,6 +1,27 @@
 {
   "changes": [
     {
+      "bucket": "blocklists",
+      "collection": "addons-bloomfilters",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "4cdda23b-ef87-1d29-11c3-68d8dd339636",
+      "last_modified": 1796819712466
+    },
+    {
+      "bucket": "thunderbird",
+      "collection": "sandbox",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "eb1a8dca-0f39-c2b9-1ac9-bb9820d53a42",
+      "last_modified": 1796808378969
+    },
+    {
+      "bucket": "thunderbird-preview",
+      "collection": "sandbox",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "eb350f78-a40e-3f64-79f6-97dfef54e727",
+      "last_modified": 1796808378821
+    },
+    {
       "bucket": "main",
       "collection": "crash-reports-ondemand",
       "host": "remote-settings-dev.allizom.org",
@@ -13,13 +34,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "8784673d-30a9-cd44-362e-5f355120b71d",
       "last_modified": 1796806379313
-    },
-    {
-      "bucket": "blocklists",
-      "collection": "addons-bloomfilters",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "4cdda23b-ef87-1d29-11c3-68d8dd339636",
-      "last_modified": 1796798113316
     },
     {
       "bucket": "main",
@@ -2027,5 +2041,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796806381623
+  "timestamp": 1796819712466
 }
