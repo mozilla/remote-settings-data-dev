@@ -6,15 +6,16 @@
       "servers": [
         {
           "hostname": "kul98.m1.fastly-masque.net",
-          "port": 2499
+          "port": 2499,
+          "quarantined": true
         }
       ]
     }
   ],
   "code": "MY",
   "id": "c54d5f62-4f52-44c2-a3f4-69847d71b90c",
-  "last_modified": 1794933403355,
+  "last_modified": 1796841010634,
   "locked": true,
   "name": "Malaysia",
-  "schema": 1794933365316
+  "schema": 1796774432273
 }
