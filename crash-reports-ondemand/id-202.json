@@ -1,10 +1,12 @@
 {
-  "description": "utility (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
+  "description": "main (Mac beta): AsyncShutdownTimeout | profile-before-change | AddonManager: shutting down.",
   "hashes": [
-    "721c4d83e8351fae7a9e9b6485d7843e1028967846b3bc60d000fe2569685253",
-    "fb92c682f5f13f39df5bc832e4592dd74cee9d298505d30c92b830c7c1162773"
+    "aab8d8a503a5016a4cf617b6dc085e820a18ee0f82b8e4d68e1c97dbf685da99",
+    "b0b41d50e0ef4b9377924a616d7989e49d3c23ffcb1d9fd8a2a53b5252bd4e4f",
+    "e708fc6ed8e2bc0e6c472688a3af28b23b3f49a15d4b0063bf066cd9a63d3bd2",
+    "12812a4d31981e749e47b0f57c5d30e6ae101a4179086df5dfc5215b704e5e6e"
   ],
   "id": "id-202",
-  "last_modified": 1796806376888,
-  "schema": 1796805950838
+  "last_modified": 1796892188084,
+  "schema": 1796891771798
 }
