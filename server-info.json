@@ -32,7 +32,7 @@
       ],
       "description": "Track modifications of records in Kinto and store the collection timestamps into a specific bucket and collection.",
       "url": "http://kinto.readthedocs.io/en/latest/tutorials/synchronisation.html#polling-for-remote-changes",
-      "version": "43.9.0"
+      "version": "43.10.0"
     },
     "counters_endpoint": {
       "description": "The __counters__ endpoint exposes how many objects are stored.",
@@ -260,7 +260,7 @@
       "reviewers_group": "{collection_id}-reviewers",
       "to_review_enabled": false,
       "url": "https://github.com/mozilla/remote-settings/tree/main/kinto-remote-settings",
-      "version": "43.9.0"
+      "version": "43.10.0"
     },
     "slack": {
       "description": "Slack notifications plugin for Kinto",
