@@ -1,10 +1,9 @@
 {
-  "description": "main (Linux beta): arena_dalloc | BaseAllocator::free | MozJemalloc::free | PageFree",
+  "description": "content (Android beta): libc.so | arena_t::Ralloc | BaseAllocator::realloc | <.plt ELF section in libxul.so> | Mutex::Unlock",
   "hashes": [
-    "b99355c63e178bc50a1144eb31a2de8773d71c851c5638b90afb9384ef5c6617",
-    "72530fd2a98b277f4daa6fbd33994320d9eeefb14a03cf0cdba0b7faa6175e5a"
+    "a66287dae6435dd53b50328a075e4ae280b599bbabbc9f17569c781cfaa081e4"
   ],
   "id": "id-180",
-  "last_modified": 1796806380255,
-  "schema": 1796805914326
+  "last_modified": 1796892190440,
+  "schema": 1796891733706
 }
