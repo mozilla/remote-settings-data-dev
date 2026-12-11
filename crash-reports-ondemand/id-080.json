@@ -1,9 +1,11 @@
 {
-  "description": "utility (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
+  "description": "content (Windows nightly): mozilla::dom::(anonymous namespace)::MessagePortIdentifierRunnable::WorkerRun",
   "hashes": [
-    "fb92c682f5f13f39df5bc832e4592dd74cee9d298505d30c92b830c7c1162773"
+    "15bbe847efded866dbdbe7de30ac0748102126e1f35c042c79c14c1db0ca9d71",
+    "232db0402a59ff5f760fd960fc4a4f54320ebf5c4554c999dd4bb894a9b081b1",
+    "bb79f6f8d192b2b5ba33b5009e5179212645d48bee6dc955b79fb29359989bdc"
   ],
   "id": "id-080",
-  "last_modified": 1796892188850,
-  "schema": 1796891562070
+  "last_modified": 1796976780948,
+  "schema": 1796976159117
 }
