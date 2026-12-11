@@ -2,6 +2,20 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "tracking-protection-lists",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "93650e72-9b98-3c5e-3131-e74cee9a79f2",
+      "last_modified": 1796951859288
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "tracking-protection-lists",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "490beab1-314c-7631-f6cc-f1e57ee697dd",
+      "last_modified": 1796951858637
+    },
+    {
+      "bucket": "main",
       "collection": "devtools-compatibility-browsers",
       "host": "remote-settings-dev.allizom.org",
       "id": "1e027d70-c2ce-d4c9-6871-3bdb00871678",
@@ -69,20 +83,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "596df906-0abf-0fa8-aa66-58071212354e",
       "last_modified": 1796868611715
-    },
-    {
-      "bucket": "main",
-      "collection": "tracking-protection-lists",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "93650e72-9b98-3c5e-3131-e74cee9a79f2",
-      "last_modified": 1796865453922
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "tracking-protection-lists",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "490beab1-314c-7631-f6cc-f1e57ee697dd",
-      "last_modified": 1796865453171
     },
     {
       "bucket": "main",
@@ -2041,5 +2041,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796947508240
+  "timestamp": 1796951859288
 }
