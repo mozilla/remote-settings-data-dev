@@ -1,14 +1,9 @@
 {
-  "description": "gpu (Android release): libc.so | libart.so | Mutex::Unlock",
+  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
   "hashes": [
-    "7c79e131f2fb8710c08474305acc0eb543be1e0e9b9abb0e46c0bdc61a67628c",
-    "e4db95ce509aca1e1ca8c22513ab13af47899461b27005241d0de6f641423af2",
-    "677aca156f105c0908f41788c10800bc42f5264f245bef17a06fade46973d1a4",
-    "858eb09a39bf194a4f65b2e390c2deeaaee5ee1ce398e9dacb776684d1f8f362",
-    "f1bbca3258ce250d8399b64bf220d820877316a6c4d06ae5cfa723d85751fbcc",
-    "c0a3b9448325e373fc93037dad5c915e392ab0115cfd2616ce0ef35f102a1d26"
+    "05ebc8b907abd70fc1b8ecc2c0bf9e9cb0318df9af7feb94f1ace99b77545dc8"
   ],
   "id": "id-066",
-  "last_modified": 1796892191444,
-  "schema": 1796891538120
+  "last_modified": 1796976783145,
+  "schema": 1796976135246
 }

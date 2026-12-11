@@ -1,13 +1,9 @@
 {
-  "description": "main (Windows nightly): __delayLoadHelper2 | <unknown in firefox.pdb>",
+  "description": "utility (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
   "hashes": [
-    "c7bff290598fd44e8ab850cde33dabb401f2144d6dbdb88ce4164323b32589ab",
-    "1a5a307d45c6acd95e5798de5634930215ec59dd7fe4a211be7928c0417d1b52",
-    "dd2432ba74ea7e11a8b4923f493db74508ad58cb4131670437dd3c39024aa3cb",
-    "fa7df9cb43d025b362fa74218a50b8568c14fcb91a4dae4af7b05142c27c06be",
-    "d6bcbf0fcd5614b371b2f6d895926c2477b90c50d073ab980d6281a1eed85c03"
+    "fb92c682f5f13f39df5bc832e4592dd74cee9d298505d30c92b830c7c1162773"
   ],
   "id": "id-356",
-  "last_modified": 1796892190460,
-  "schema": 1796892035206
+  "last_modified": 1796976782358,
+  "schema": 1796976633628
 }
