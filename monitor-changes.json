@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "partitioning-exempt-urls",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "7cd48d37-fa7b-8a18-b6c6-fc6d0ff4873d",
+      "last_modified": 1797012220346
+    },
+    {
       "bucket": "main",
       "collection": "crash-reports-ondemand",
       "host": "remote-settings-dev.allizom.org",
@@ -1870,13 +1877,6 @@
       "last_modified": 1634312278438
     },
     {
-      "bucket": "main-preview",
-      "collection": "partitioning-exempt-urls",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "7cd48d37-fa7b-8a18-b6c6-fc6d0ff4873d",
-      "last_modified": 1634312278189
-    },
-    {
       "bucket": "main",
       "collection": "normandy-recipes-capabilities",
       "host": "remote-settings-dev.allizom.org",
@@ -2041,5 +2041,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796976783658
+  "timestamp": 1797012220346
 }
