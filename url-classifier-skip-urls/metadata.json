@@ -5,7 +5,7 @@
     "feature"
   ],
   "id": "url-classifier-skip-urls",
-  "last_modified": 1796860864557,
+  "last_modified": 1796947278202,
   "schema": {
     "description": "Skip list entry for URL-Classifier features",
     "properties": {
@@ -28,31 +28,31 @@
   },
   "signature": {
     "mode": "p384ecdsa",
-    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
-    "ref": "dfjq7fdr3m0x1lc8cpx3ve2we",
-    "signature": "i1mxRqzQTQOzCL8d0hk9jaLVERMUZOWJMdNdNJz1ichPOZYayT6lqGy8xaBWmGLGhmI4Jz3xXiHq8jRligbYR3ZMtpvQz8YW6go4xQUC_ZY61VpVEewZRarja-_Ixo1Z",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
+    "ref": "2hqqsrfa3sqvovp816uf4rfcg",
+    "signature": "Faf2Y7wrwRJXh6isAk-T5eAKcKmayaf8oOORTQBipnFp0n-WsL3dcsY9XQ_ZkEIYT0RReB5aPS0Aivj-peHfJots7hFRAIUKq6RV0nqmNsaCClQmqAcsYkpDW7zZ1THK",
     "signer_id": "cas_new_remote-settings",
     "type": "contentsignaturepki",
-    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
   },
   "signatures": [
     {
       "mode": "p384ecdsa",
-      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
-      "ref": "dfjq7fdr3m0x1lc8cpx3ve2we",
-      "signature": "i1mxRqzQTQOzCL8d0hk9jaLVERMUZOWJMdNdNJz1ichPOZYayT6lqGy8xaBWmGLGhmI4Jz3xXiHq8jRligbYR3ZMtpvQz8YW6go4xQUC_ZY61VpVEewZRarja-_Ixo1Z",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
+      "ref": "2hqqsrfa3sqvovp816uf4rfcg",
+      "signature": "Faf2Y7wrwRJXh6isAk-T5eAKcKmayaf8oOORTQBipnFp0n-WsL3dcsY9XQ_ZkEIYT0RReB5aPS0Aivj-peHfJots7hFRAIUKq6RV0nqmNsaCClQmqAcsYkpDW7zZ1THK",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
-      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
     },
     {
       "mode": "p384ecdsa",
-      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAENGbEOhfL0cgtqj5AmDmXQgxN1SAY03+Oql7/Oqq+thPTVnizBWbh60SmJ9WzxO+xuRYhZOUoSF4dkaeQGDrFIbB2sP2maFEh3kJukhRDk90qMJeWKoMPLTMo93zF9WLb",
-      "ref": "2jcnveq47b04i3fi5u487uipys",
-      "signature": "NZsyBnkwQ6Zb-p_azkb0InRIirX2jLk9pN-XWIglKQ5EKQSCxZQ1FFudTsZN8sdndfHhmntevcAFgcRg-wal2KQZFWPMSAdA4kBWxjN2-hx93o9ebl5ks_Z0Xq__JrkD",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
+      "ref": "2ruxx0clv7izc3jvtlknbxyega",
+      "signature": "0UjajXs0TmMGsznBRCg6qdlJkUYaocYq74PZkGlOolzs_z_WXP153zN0dNvWdoX3UWSetMbdQg78Yx1zqt1mJoonVcbXcexBK-vW8bFsXgmLwL-4Nf0_N8gQWhOFtPus",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
-      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-09-18-03-07.chain"
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
     }
   ]
 }
