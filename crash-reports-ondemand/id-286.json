@@ -1,9 +1,10 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | libmedia_jni.so",
+  "description": "content (Linux nightly): CanonicalizeXPCOMParticipant",
   "hashes": [
-    "701bdd08ca236b8879de35fe3d91e1e5837cb21e640bdae801f4bd25dbd5f9ce"
+    "aef780318a06d992e8ec6c426b1e13e92cc17076c224fad907f298532c689dd6",
+    "2874a6394fa7f6ac704f1d7dba2ec523eb3cbf3d52e9d81cb41d346cd1ebe558"
   ],
   "id": "id-286",
-  "last_modified": 1796976782750,
-  "schema": 1796976513301
+  "last_modified": 1797063806340,
+  "schema": 1797063506591
 }

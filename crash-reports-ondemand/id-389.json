@@ -1,10 +1,9 @@
 {
-  "description": "content (Windows nightly): arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | je_free | js_free | js::TempAllocPolicy::free_ | mozilla::Vector<T>::~Vector | js::jit::JitActivation::~JitActivation",
+  "description": "content (Android beta): mozilla::gfx::VRManagerChild::Get",
   "hashes": [
-    "c556507d15bf5e34b95788d33fb99280225de0b5d4e43672e6328999255aac5f",
-    "e18cfe2dbcb7f746bac98449e8784c589f8905beac252ced268741901dc2debd"
+    "6ac681d32f29083f3ae5fed7134d47c186ea36d59befeadee53dc5aa524c8aae"
   ],
   "id": "id-389",
-  "last_modified": 1796976783581,
-  "schema": 1796976690160
+  "last_modified": 1797063807736,
+  "schema": 1797063688284
 }

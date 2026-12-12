@@ -1,9 +1,35 @@
 {
-  "description": "plugin (Windows nightly): widevinecdm.dll | mozilla::interceptor::FuncHook<T>::operator()",
+  "description": "main (Windows beta): Abort | nsTSubstring<T>::ReleaseData | nsTSubstring<T>::Finalize | nsTSubstring<T>::~nsTSubstring | NS_DebugBreak | nsDebugImpl::Abort | _NS_InvokeByIndex",
   "hashes": [
-    "bbd97d5667f28e336e9fcb53ecc6e43a2ae85a59a83af0292d4b213983779a7b"
+    "c674e865a5ce79bebec970380fca4ff15f4ee5a893d77fcd8ebb6f6418fe4d40",
+    "ab54d16a93630aabf7094e1699afee691623e1e65e132e82e99190b27d3bfa82",
+    "1a24042827744157061a5795ed705c708445d8877c86646d2d8261977a2fb36d",
+    "ac34d44bf3beb9c8eff43bac11f4823e3ea2a04204c5918108ba7aa77e1669ef",
+    "32f4730df75be649a809f40e37aa207442a930cfe8eb00b7fc8fc06da40b2588",
+    "1d8b3f471c2968b1e46222a220d8464093ece6ff7602cf91c6f8eaa837d54061",
+    "b6a2ffc4109193e08c855a280d6ed5cc8c7ba23a6ef9fc23017add39af3fc914",
+    "b7990107d0fb099fc21757ab19b8f34fff8e828f541fbfa4d5c96ff4f5de7f57",
+    "be0e3b4e2de40ec2b9fadc7fd1cdff7dfc5f1e8949bf8adb5533dddfb36a0207",
+    "e65039d32f43b28688a5ed138a339b01ecda5e5e10d78d0b7a46f6bbb38d3271",
+    "2e19b4c1383140697fe3b3e8c6ed88e061134ed33f376b1e23223c391ebbed0b",
+    "746909db401ed2824023f0792eb37828c03ee7b86fc728b205bcc923da01790c",
+    "af3902defb7ba5d248ad7660e7dc7070f314c1d009dfa42d1ea36eebe9f37b26",
+    "1fcc71dfa4cfced41b1de575181b96a6f30e2bf1e4f16769c8f40e15c9794daa",
+    "e6cf794c31d030e006246c29f9e26c7e9ebc114a8bf49b6f99dcf2be32a7fdd4",
+    "afdcd2e006f95b637d58d5b3f876e4ea0c0ee1ba562548e9842e4be48128cd4c",
+    "4deb939416acee53c597b7b6982524019fd1fa041fdda57a649cbe11582bdea4",
+    "d6df316bf9ebf74e1033741429e60ac18d2d88a174f49887ef8c0a4abf279cc8",
+    "c9c92e4fffb2b266ad642308517fdf005eeaef8a212e73f9873f152b869580d4",
+    "4dbda6e385cb4ab22ae5e1163c1bb26f50595de66d6d31de506ab81426a996ae",
+    "1c36fbddba034d61d45dd647acddc32982fdf45a9cd944155b268fb0e0787cf1",
+    "c06a77bc1183c9863b8e7c7004b9b115ed50634d5e25ac1e54b7962e02b0f037",
+    "c2dbb8c303eb96f2ed6ca6bdd77fe0ac7e15f97523e8b9032c7bbefd6e32388b",
+    "0aaef109e98593fa5b52998a4c48b06ade4eb5bebcec8d61e06d6b76c6a0c43f",
+    "fc5e99a8dfd166ba58c1091ea4b3fde0b65bad7c3219c865a23b17882108740f",
+    "6fc40b553af336d97e1b2e134b2fcc1da86e5ce354ded86d32393b8341287f87",
+    "49368168463ebf3a612f154d3798a37bbe23d221335fda88472274f01b892475"
   ],
   "id": "id-063",
-  "last_modified": 1796976782301,
-  "schema": 1796976130139
+  "last_modified": 1797063805533,
+  "schema": 1797063114882
 }

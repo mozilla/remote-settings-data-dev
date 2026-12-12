@@ -1,10 +1,11 @@
 {
-  "description": "main (Mac beta): AsyncShutdownTimeout | AddonManager: Waiting to start provider shutdown. | AddonRepository Background Updater",
+  "description": "gpu (Android beta): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
   "hashes": [
-    "4a9727e7965b446c43eed9457a02c3f3cf95fa3d6169798decc4dedaeb895177",
-    "61b563b5a9f61a8e07f81450ba20b115c3d646925a40c202e817b2f00d798335"
+    "ee04b2e01ff28a04550d8b08651721ea806c481fa32a00c3dfd8ef2b9b7548ce",
+    "bfe5ce7e544733f19d177af14b836090fdca6be2066bf95135e24f2c47ab73f6",
+    "4af2a4e97202e1f5733462821fb3196b6aaeef6873caf1fb547cf4d52d54a220"
   ],
   "id": "id-401",
-  "last_modified": 1796976782417,
-  "schema": 1796976710185
+  "last_modified": 1797063805764,
+  "schema": 1797063708311
 }

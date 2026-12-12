@@ -1,15 +1,10 @@
 {
-  "description": "main (Windows nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash | js::gc::AllocateTenuredCellInGC",
+  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
   "hashes": [
-    "b0ce49bb3abe810c890ed5a80a4e62a2950e830a89f8837c823aa94ae1ffa990",
-    "d8eb8ec46ab16ed37682370eace5ef2fb2e38a386ae36e720dd7e1aba1e921e2",
-    "83fe7c9a1601d2dc76ef0f798bce2d6efcab76289566bb87db121ff815bfb0c0",
-    "e3fe570e77fe559dd75a66f6fe7ac5bbe4b7df9be37847944bb68ecdf835e2fa",
-    "a04b223bbf231d99c0807e11d69275c43eb51d5953f797e2b06495a3fcf195f8",
-    "bf7384c73eb6b4673104feb1cfc9d7e63384dc298c919a0d7df691996cee6f06",
-    "faff9211cdfe2b7ee9a918a34d96143fe702427ade84494c65f06bfd9afd349c"
+    "fe0884fef50ac122e2974b939921a3f9a5138ded2725d18dfc9e96586f306d19",
+    "3cfe4fadc20c8aced7666903edca5d7e6b8020520ddb8563a5e57236786f0cc0"
   ],
   "id": "id-087",
-  "last_modified": 1796976782425,
-  "schema": 1796976170550
+  "last_modified": 1797063805782,
+  "schema": 1797063158399
 }
