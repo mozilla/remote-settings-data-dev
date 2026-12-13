@@ -1,9 +1,9 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | fetch_pixel_a8r8g8b8_32_sRGB",
+  "description": "content (Mac beta): OOM | large | NS_ABORT_OOM | nsTArray_Impl<T>::AppendElementsInternal<T> | nsTArray<T>::AppendElements<T> | mozilla::a11y::NotificationController::ScheduleContentInsertion",
   "hashes": [
-    "77be85970e0c6e87a7908c0f7aff19b165348f7152e8f65d19eec443434be359"
+    "ea058e15900e3811cfb3e42b1b009c304bcbd14385eb5510f3a1c8d2f7cd15a7"
   ],
   "id": "id-111",
-  "last_modified": 1797063807225,
-  "schema": 1797063201934
+  "last_modified": 1797150222601,
+  "schema": 1797149600542
 }

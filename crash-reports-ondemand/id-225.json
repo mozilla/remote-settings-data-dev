@@ -1,11 +1,10 @@
 {
-  "description": "content (Windows nightly): gfxPlatform::Init | gfxPlatform::InitChild | mozilla::dom::ContentChild::InitGraphicsDeviceData",
+  "description": "main (Linux beta): mozilla::layers::CompositorBridgeParent::RecvAdoptChild",
   "hashes": [
-    "6a37ab23b6a897d140c50f6e48dd4c0327605bc9eaa19d39a7a1dad4742ca95c",
-    "465b298b015c164b74f2891451c360c75a3adeb6e1339e48f5957aabd4149a2b",
-    "92ae706a8c9de5c21e9b87decc180520ae5455e0a4b2daeacd1640821325f529"
+    "159eb3d0731caa854165e90be8aaff036b30f9fec6350b19209f5962f47db69b",
+    "bf4b8966c44db47f70732a48b06eac07402572118f7c155a11bda11bdbc11343"
   ],
   "id": "id-225",
-  "last_modified": 1797063806411,
-  "schema": 1797063401237
+  "last_modified": 1797150221863,
+  "schema": 1797149798156
 }

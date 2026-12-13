@@ -1,10 +1,9 @@
 {
-  "description": "utility (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
+  "description": "utility (Mac release): IPC::MessageWriter::WriteUInt32 | IPC::ParamTraitsFixed<T>::Write | IPC::ParamTraits<mozilla::ArrayOfRemoteAudioData::RemoteAudioData>::Write | _ZN3IPC18WriteSequenceParamION7mozilla22ArrayOfRemoteAudioData15RemoteAudioDataEEEvPNS_13MessageWriterEPu20_...",
   "hashes": [
-    "51cbd259cae7bcb9f0fb18534cb65bf41c78e39e2ef8b56c5b6c206de7f8def2",
-    "aa73512a3f4d228557c9d96936aa297d1020b4c09677032f6d6f3950463f088a"
+    "54dc726a166c701475a78ce365b34bc823bd258e822a615b664b279dcf6530bd"
   ],
   "id": "id-239",
-  "last_modified": 1797063806706,
-  "schema": 1797063427461
+  "last_modified": 1797150222058,
+  "schema": 1797149823466
 }
