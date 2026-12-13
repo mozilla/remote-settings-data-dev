@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "fxmonitor-breaches",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "9062b92a-9ad6-4efd-7bdb-5ea3819fdd8e",
+      "last_modified": 1797120029400
+    },
+    {
       "bucket": "main",
       "collection": "crash-reports-ondemand",
       "host": "remote-settings-dev.allizom.org",
@@ -174,13 +181,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "2fa45b12-8945-e1ec-3d03-5e373f34bd1f",
       "last_modified": 1796368532899
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "fxmonitor-breaches",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "9062b92a-9ad6-4efd-7bdb-5ea3819fdd8e",
-      "last_modified": 1796256031135
     },
     {
       "bucket": "main",
@@ -2041,5 +2041,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797063807894
+  "timestamp": 1797120029400
 }
