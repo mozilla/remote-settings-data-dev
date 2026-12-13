@@ -1,10 +1,11 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | mojo::core::ports::Node::SendUserMessageInternal",
+  "description": "gpu (Android beta): mozilla::detail::MutexImpl::lock",
   "hashes": [
-    "f02a11ce3b63a061ab71a20e6ba3c4e9172304fe048b4d622e9f0a7724c9a722",
-    "99b472b6e01e894f1a82f524d69fdb895d2ac86ca21f32537d759227e46d543c"
+    "60e7247decd6a57f6ed7513f66c5506d12b2f6ca70307a92c04086d623e51d1e",
+    "4f531ce9b75f5d66963a07e226db5c65314eb0d1dc37bd4737b9087a524fc04b",
+    "dd8fedb40251fe4dbc30783d4b1205269a7d3eaa9449ba1698e0666195e7784a"
   ],
   "id": "id-279",
-  "last_modified": 1797063798734,
-  "schema": 1797063495193
+  "last_modified": 1797150218890,
+  "schema": 1797149892040
 }

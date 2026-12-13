@@ -1,9 +1,14 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::jit::AttachBaselineCacheIRStubLocked",
+  "description": "gpu (Android release): MOZ_CrashSequence",
   "hashes": [
-    "9321c988b8ff7a58316919afb290d40604d827389d0e680d10254f9e09a8c89c"
+    "2d4b00bffe56cf4ad996b79a3fe25be4ad36a211e68152a191a1fdd34bd881c3",
+    "00492483c00867a0d04dde71e229459edcf06374e5274f60637ffbb80d456640",
+    "dcb2fe2d6fd2364da6f211a226bd3ffd0dd6a3be79b13492f9d8e57306818081",
+    "f863a6bf2c06ba30b444f79175562734cfc77e8c480e2b1ead2378bbc781dc2f",
+    "9a58e7ab50b4ea2d0930cc742a3c7ace7f015aa06b7ce76e8c3f66af59828aed",
+    "44dd023104ca328dbfda6280a2fd56d65630ae90587c23cd9eb67683da5aee95"
   ],
   "id": "id-051",
-  "last_modified": 1797063802293,
-  "schema": 1797063094073
+  "last_modified": 1797150219416,
+  "schema": 1797149495471
 }
