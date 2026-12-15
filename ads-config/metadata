@@ -1,0 +1,98 @@
+{
+  "attachment": {
+    "enabled": false,
+    "required": false
+  },
+  "bucket": "main-preview",
+  "displayFields": [
+    "id",
+    "type",
+    "redirect-blocker.addon_id",
+    "filter_expression"
+  ],
+  "id": "ads-config",
+  "last_modified": 1797369925529,
+  "schema": {
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "type": {
+              "const": "redirect-blocker"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "redirect-blocker"
+          ]
+        }
+      }
+    ],
+    "properties": {
+      "filter_expression": {
+        "description": "JEXL target filter. Leave empty for all clients.",
+        "title": "Filter expression",
+        "type": "string"
+      },
+      "redirect-blocker": {
+        "additionalProperties": false,
+        "description": "An add-on that blocks the redirects on the path to an ad's landing page.",
+        "properties": {
+          "addon_id": {
+            "description": "For example uBlock0@raymondhill.net",
+            "minLength": 1,
+            "title": "Add-on ID",
+            "type": "string"
+          }
+        },
+        "required": [
+          "addon_id"
+        ],
+        "title": "Redirect blocker",
+        "type": "object"
+      },
+      "type": {
+        "enum": [
+          "redirect-blocker"
+        ],
+        "title": "Record type",
+        "type": "string"
+      }
+    },
+    "required": [
+      "type"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
+    "ref": "3r72rsjjtqz8b2exw4um6o3bbw",
+    "signature": "UlSDhj3aMPGY6EkEgOhBUfUYV7fTtQzN0nBK-ARxg7dN_Lcq0ix23Hja9U2sNovz14YP-T60iH2Iplk1a4CEtzvS29Xzxffz1-yRKK1co9ADZwU71WI7jVjZScgFjm0G",
+    "signer_id": "cas_new_remote-settings",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
+      "ref": "3r72rsjjtqz8b2exw4um6o3bbw",
+      "signature": "UlSDhj3aMPGY6EkEgOhBUfUYV7fTtQzN0nBK-ARxg7dN_Lcq0ix23Hja9U2sNovz14YP-T60iH2Iplk1a4CEtzvS29Xzxffz1-yRKK1co9ADZwU71WI7jVjZScgFjm0G",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
+      "ref": "8iodz2sis97s17gmgud3oklir",
+      "signature": "p33EKIY2spDzc-CM4VJhNuD2a3JnW5O_2vww-7tof-2PpvZPMczYF1VblMcMjBw3lkb8BWsAP8ll2OhpE8UZvxfWXee8ydo0ERswdPflwLeXnALKbabdNBSOX_EwGCqv",
+      "signer_id": "cas_new_remote-settings",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
