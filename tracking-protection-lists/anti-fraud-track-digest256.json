@@ -6,16 +6,16 @@
   "ExcludedCategories": [],
   "Name": "anti-fraud-track-digest256",
   "Type": "Tracker",
-  "Version": 1797210603,
+  "Version": 1797297006,
   "attachment": {
     "filename": "anti-fraud-track-digest256",
-    "hash": "eb6939baf9c515efc736eecdc8ecc116f7f926cc1570dfa517da050525748f2a",
-    "location": "main-workspace/tracking-protection-lists/20261214011129--anti-fraud-track-digest256--7e139fa1-6230-4ab2-9a64-833710a63936",
+    "hash": "4ccfe4fca77077c81642e61ebe75352ee4ef867a589b42ea56c55419d03a6631",
+    "location": "main-workspace/tracking-protection-lists/20261215011132--anti-fraud-track-digest256--d822461a-4aca-4dfd-98ba-d432bb8fefd6",
     "mimetype": "text/plain",
     "size": 980
   },
   "filter_expression": "env.version|versionCompare(\"161.0a1\") >= 0",
   "id": "anti-fraud-track-digest256",
-  "last_modified": 1797211041529,
-  "schema": 1797210688259
+  "last_modified": 1797297453244,
+  "schema": 1797297090885
 }
