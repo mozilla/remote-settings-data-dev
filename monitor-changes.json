@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "change-password-urls",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "3ed1cdf0-7600-be6c-3a10-0d341787b329",
+      "last_modified": 1797354100476
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "change-password-urls",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "f3a6ba2c-3ebd-0f90-9eaf-dcd009c7edd0",
+      "last_modified": 1797354099807
+    },
+    {
       "bucket": "main-preview",
       "collection": "password-rules",
       "host": "remote-settings-dev.allizom.org",
@@ -202,20 +216,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "f66a1370-72e4-edeb-9a71-4c78598a29d4",
       "last_modified": 1796149915002
-    },
-    {
-      "bucket": "main",
-      "collection": "change-password-urls",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "3ed1cdf0-7600-be6c-3a10-0d341787b329",
-      "last_modified": 1796144497228
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "change-password-urls",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "f3a6ba2c-3ebd-0f90-9eaf-dcd009c7edd0",
-      "last_modified": 1796144496048
     },
     {
       "bucket": "main-preview",
@@ -2041,5 +2041,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797354013766
+  "timestamp": 1797354100476
 }
