@@ -1,7 +1,7 @@
 {
   "bucket": "main",
   "id": "url-parser-default-unknown-schemes-interventions",
-  "last_modified": 1797206461002,
+  "last_modified": 1797292867463,
   "schema": {
     "description": "track common schemes that are known to cause breakage and thus should bypass the\nDefaultURI parser and use the previous default parser",
     "properties": {
@@ -16,8 +16,8 @@
   "signature": {
     "mode": "p384ecdsa",
     "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-    "ref": "2i2cf71emaukp23t0i0glc6iyu",
-    "signature": "SrC-Z0bHFe40i1olgJnKAKw7V0-M2JCPgRC8fq1CcaOnE9dI1A7iJEr7exO79fHH1eekTs9NYZI4w9RPIK0kXMAFb846GPyVcNKTtEXO1lnD5_Enk-s_DmPtZ1xgAE9i",
+    "ref": "fzv4q66zaalm1k198p2kpfqr6",
+    "signature": "y64u4Vm_ikedLvHbwhbe4JEclXR77gZ5sQkEW9eJ5H_Pvy9QM8WxQEUVDPYKIaWzTMX9pwJjRqphlXuaheOxCOFAc1Yf6I7Y86IV5bJoLdhDfT9pPqmK5nTbCR2xI4rq",
     "signer_id": "cas_new_remote-settings",
     "type": "contentsignaturepki",
     "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
@@ -26,8 +26,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "2i2cf71emaukp23t0i0glc6iyu",
-      "signature": "SrC-Z0bHFe40i1olgJnKAKw7V0-M2JCPgRC8fq1CcaOnE9dI1A7iJEr7exO79fHH1eekTs9NYZI4w9RPIK0kXMAFb846GPyVcNKTtEXO1lnD5_Enk-s_DmPtZ1xgAE9i",
+      "ref": "fzv4q66zaalm1k198p2kpfqr6",
+      "signature": "y64u4Vm_ikedLvHbwhbe4JEclXR77gZ5sQkEW9eJ5H_Pvy9QM8WxQEUVDPYKIaWzTMX9pwJjRqphlXuaheOxCOFAc1Yf6I7Y86IV5bJoLdhDfT9pPqmK5nTbCR2xI4rq",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
@@ -35,8 +35,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "2lav5jtp9vv5w17zqw5f7slelu",
-      "signature": "KsbiSv5U5kQsLB5xNfPvG_-DfoWUmR30APVgmQK0XRZ9t87bQSDdV_bg1katf4EpgopliM282QnHxhIixMJlXk1AIZ52V7fGPdGmGWhliZ8-yylslqYCn24Zz3Ha5QX7",
+      "ref": "2z5fra4jz288z28kts4v3mbf56",
+      "signature": "Im9ckTvpU3SDSQ4Y-ywpHOIIa5Tpw4IESj9CLtFlySFdmtD75C1aoBakKknymDMPM70PvYkCwedCC5Xyd2z7XPny2CG1fzKsSgBiUVLbynNRs2bSkbVOrBN50DmiAdQX",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
