@@ -1,11 +1,10 @@
 {
-  "description": "gpu (Windows nightly): amdh264enc64.dll | mozilla::MFTEncoder::SendMFTMessage",
+  "description": "gpu (Android beta): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
   "hashes": [
-    "62a2dc52c1a40fc0e051b5651375ab6a50150e4d1b13bcbd0fdea70e73bbdfc6",
-    "8a3d1ae424141fcd004e3cc9f7947a8d1a28d9c2ee966f59b79fd89616bb3db3",
-    "1e1f2effa83416a2e00284c1aed2d43a819319f8651f05b54f627ecf6744b3fc"
+    "4af2a4e97202e1f5733462821fb3196b6aaeef6873caf1fb547cf4d52d54a220",
+    "fa56230242bbadafc699d4bd216263af039804bc54a017ae311332d479f5881e"
   ],
   "id": "id-276",
-  "last_modified": 1797237269334,
-  "schema": 1797236895386
+  "last_modified": 1797324903488,
+  "schema": 1797324520726
 }
