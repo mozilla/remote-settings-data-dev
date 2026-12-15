@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "ads-config",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "da915f31-a964-116a-b260-fc4350fcd666",
+      "last_modified": 1797369925545
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "ads-config",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "3ad1f159-dca6-7a0f-20b1-1ccbf90e5f54",
+      "last_modified": 1797369925253
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "remote-settings-dev.allizom.org",
@@ -2041,5 +2055,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797359722258
+  "timestamp": 1797369925545
 }
