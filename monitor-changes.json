@@ -2,6 +2,34 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "tracking-protection-lists-ios",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "6e49c46f-b89b-f0d8-de67-c8a001782e05",
+      "last_modified": 1797383897381
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "tracking-protection-lists-ios",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "6853a52b-b89b-d4aa-9312-ce2d56ec5802",
+      "last_modified": 1797383897118
+    },
+    {
+      "bucket": "main",
+      "collection": "tracking-protection-lists",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "93650e72-9b98-3c5e-3131-e74cee9a79f2",
+      "last_modified": 1797383875959
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "tracking-protection-lists",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "490beab1-314c-7631-f6cc-f1e57ee697dd",
+      "last_modified": 1797383875217
+    },
+    {
+      "bucket": "main",
       "collection": "ads-config",
       "host": "remote-settings-dev.allizom.org",
       "id": "da915f31-a964-116a-b260-fc4350fcd666",
@@ -90,20 +118,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "596df906-0abf-0fa8-aa66-58071212354e",
       "last_modified": 1797300612233
-    },
-    {
-      "bucket": "main",
-      "collection": "tracking-protection-lists",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "93650e72-9b98-3c5e-3131-e74cee9a79f2",
-      "last_modified": 1797297453399
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "tracking-protection-lists",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "490beab1-314c-7631-f6cc-f1e57ee697dd",
-      "last_modified": 1797297452685
     },
     {
       "bucket": "main-preview",
@@ -244,20 +258,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "b0aae6c1-27a0-9eac-c384-534005953497",
       "last_modified": 1795609257601
-    },
-    {
-      "bucket": "main",
-      "collection": "tracking-protection-lists-ios",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "6e49c46f-b89b-f0d8-de67-c8a001782e05",
-      "last_modified": 1795137484048
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "tracking-protection-lists-ios",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "6853a52b-b89b-d4aa-9312-ce2d56ec5802",
-      "last_modified": 1795137483862
     },
     {
       "bucket": "main",
@@ -2055,5 +2055,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797369925545
+  "timestamp": 1797383897381
 }
