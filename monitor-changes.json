@@ -2,6 +2,27 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "content-classifier-lists",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "3bc6b4aa-f043-2c57-d2ee-b87afa5eb6d5",
+      "last_modified": 1797387012054
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "content-classifier-lists",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "596df906-0abf-0fa8-aa66-58071212354e",
+      "last_modified": 1797387011739
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "url-classifier-exceptions",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "2c083a3a-2cc0-d49b-92e9-8d4010147469",
+      "last_modified": 1797387011098
+    },
+    {
+      "bucket": "main",
       "collection": "tracking-protection-lists-ios",
       "host": "remote-settings-dev.allizom.org",
       "id": "6e49c46f-b89b-f0d8-de67-c8a001782e05",
@@ -106,20 +127,6 @@
       "last_modified": 1797324903901
     },
     {
-      "bucket": "main",
-      "collection": "content-classifier-lists",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "3bc6b4aa-f043-2c57-d2ee-b87afa5eb6d5",
-      "last_modified": 1797300612522
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "content-classifier-lists",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "596df906-0abf-0fa8-aa66-58071212354e",
-      "last_modified": 1797300612233
-    },
-    {
       "bucket": "main-preview",
       "collection": "fxmonitor-breaches",
       "host": "remote-settings-dev.allizom.org",
@@ -202,13 +209,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "eb350f78-a40e-3f64-79f6-97dfef54e727",
       "last_modified": 1796808378821
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "url-classifier-exceptions",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "2c083a3a-2cc0-d49b-92e9-8d4010147469",
-      "last_modified": 1796695810935
     },
     {
       "bucket": "main",
@@ -2055,5 +2055,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797383897381
+  "timestamp": 1797387012054
 }
