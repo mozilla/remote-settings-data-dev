@@ -1,9 +1,10 @@
 {
-  "description": "gpu (Mac beta): gl::Framebuffer::unsetSurfaces",
+  "description": "content (Linux beta): arena_dalloc | BaseAllocator::free | MozJemalloc::free | free | <mozglue_static::GeckoAlloc as core::alloc::global::GlobalAlloc>::dealloc",
   "hashes": [
-    "c6f5a6a3a64e7155c6932eedfbb74e1045981578740cff06bf3d11e12305d460"
+    "7aac1afd07001c9312dfa30df7b02663c66bf29b4af872ee8f1d34fab2fc3e61",
+    "b7aa362f58d6f0a63591e1bb8504f1dd40925a64851fa7b4ad0d13235630eadf"
   ],
   "id": "id-228",
-  "last_modified": 1797324902875,
-  "schema": 1797324432544
+  "last_modified": 1797497771633,
+  "schema": 1797497250644
 }
