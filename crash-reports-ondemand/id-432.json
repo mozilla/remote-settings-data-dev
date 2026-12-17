@@ -1,10 +1,9 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
+  "description": "utility (Windows nightly): LiferayNativityUtil_x64.dll | LiferayNativityErrorOverlay_x64.dll | CFSIconOverlayManager::_GetFileOverlayInfo",
   "hashes": [
-    "ae64c6fa051726b1b8e37ca957981e026e585095e3627c077f273b6424888649",
-    "644d57c8bd5c570335db66a27dcdf183b5f34247201e06c607498f85946d3e64"
+    "1d0d9db3997dac19638918a91b393c21c25701113610d0ce1fb8aa1bf85a654a"
   ],
   "id": "id-432",
-  "last_modified": 1797324905402,
-  "schema": 1797324816527
+  "last_modified": 1797497774460,
+  "schema": 1797497641576
 }
