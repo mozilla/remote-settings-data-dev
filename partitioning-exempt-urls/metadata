@@ -8,7 +8,7 @@
     "startup"
   ],
   "id": "partitioning-exempt-urls",
-  "last_modified": 1797552019586,
+  "last_modified": 1797638418506,
   "schema": {
     "description": "an exempt list that partitioning will be automatically relaxed for specific\norigins.",
     "properties": {
@@ -32,8 +32,8 @@
   "signature": {
     "mode": "p384ecdsa",
     "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-    "ref": "2cphg3pm9onjv3juerhrj8vqfl",
-    "signature": "USfwgLz3-nM4zsVXiBgtdXjagtMVd7CiT4cOlZLOc8A_-CrQAzur1fVGa8zQO3oJTIfy9oLCAU68Dqa5-5h3K5kVPGp9EtBqW8BVdu-Nw8lS9cO6u7R4KB5agpiBCzVs",
+    "ref": "1wcubf972uoi689d2uptg9124",
+    "signature": "i07HF2_NIykGgPdPoYfSp-FZSDMOE3vCjhr7t2Lrz7_zfUYy0ZBimiWgqF--4UiuybVluHHGsc2IFy_KTePB31saydlhxEPGVs6ZGikDyOD3Q_t2Hzm-n6i5TWyJOm3D",
     "signer_id": "cas_new_remote-settings",
     "type": "contentsignaturepki",
     "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
@@ -42,8 +42,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "2cphg3pm9onjv3juerhrj8vqfl",
-      "signature": "USfwgLz3-nM4zsVXiBgtdXjagtMVd7CiT4cOlZLOc8A_-CrQAzur1fVGa8zQO3oJTIfy9oLCAU68Dqa5-5h3K5kVPGp9EtBqW8BVdu-Nw8lS9cO6u7R4KB5agpiBCzVs",
+      "ref": "1wcubf972uoi689d2uptg9124",
+      "signature": "i07HF2_NIykGgPdPoYfSp-FZSDMOE3vCjhr7t2Lrz7_zfUYy0ZBimiWgqF--4UiuybVluHHGsc2IFy_KTePB31saydlhxEPGVs6ZGikDyOD3Q_t2Hzm-n6i5TWyJOm3D",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
@@ -51,8 +51,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "15pim9stcsua3jjbaxj2902yb",
-      "signature": "zloflfNSKfIRipKuOpnPHGGhN-UJTAqauJa0dzLuXYqTk2Xy2phHIKXJn2kyxJ_vDkcoc11A5u5QmC3jyUyWL9vZpScEN0XI2q-ptMz_LSv0JjEIgy_4VWvFg9ytmed-",
+      "ref": "3q046h17xxyu223jphr2sc9vjz",
+      "signature": "gEHEEIfySA3OLoIO3G8PNJACSL4IFTHii_dCM79yAusqQaVbTT66xDyYOuC5K4XmsxnPErwtK3DB9CDuGUrFL_xSRc7vyCEWJWU_BA4ynhiwCdkaSvjBvZr5FVUG_Va0",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
