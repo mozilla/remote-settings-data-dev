@@ -1,6 +1,27 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "url-classifier-exceptions",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "2c083a3a-2cc0-d49b-92e9-8d4010147469",
+      "last_modified": 1797646211767
+    },
+    {
+      "bucket": "main",
+      "collection": "content-classifier-lists",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "3bc6b4aa-f043-2c57-d2ee-b87afa5eb6d5",
+      "last_modified": 1797646211460
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "content-classifier-lists",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "596df906-0abf-0fa8-aa66-58071212354e",
+      "last_modified": 1797646211097
+    },
+    {
       "bucket": "main",
       "collection": "tracking-protection-lists",
       "host": "remote-settings-dev.allizom.org",
@@ -34,27 +55,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "4cdda23b-ef87-1d29-11c3-68d8dd339636",
       "last_modified": 1797597375862
-    },
-    {
-      "bucket": "main",
-      "collection": "content-classifier-lists",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "3bc6b4aa-f043-2c57-d2ee-b87afa5eb6d5",
-      "last_modified": 1797559813647
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "content-classifier-lists",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "596df906-0abf-0fa8-aa66-58071212354e",
-      "last_modified": 1797559813378
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "url-classifier-exceptions",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "2c083a3a-2cc0-d49b-92e9-8d4010147469",
-      "last_modified": 1797559811932
     },
     {
       "bucket": "main",
@@ -2055,5 +2055,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797643019586
+  "timestamp": 1797646211767
 }
