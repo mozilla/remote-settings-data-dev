@@ -1,10 +1,9 @@
 {
-  "description": "content (Linux beta): arena_dalloc | BaseAllocator::free | MozJemalloc::free | free | <mozglue_static::GeckoAlloc as core::alloc::global::GlobalAlloc>::dealloc",
+  "description": "content (Mac nightly): js::gc::LargeBuffer::zoneFromAnyThread",
   "hashes": [
-    "7aac1afd07001c9312dfa30df7b02663c66bf29b4af872ee8f1d34fab2fc3e61",
-    "b7aa362f58d6f0a63591e1bb8504f1dd40925a64851fa7b4ad0d13235630eadf"
+    "231e9926390d152d877ca1788d16ca191669f8202b4c1e25c0d7b121845f0ae5"
   ],
   "id": "id-228",
-  "last_modified": 1797497771633,
-  "schema": 1797497250644
+  "last_modified": 1797670500140,
+  "schema": 1797670008536
 }
