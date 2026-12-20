@@ -11,7 +11,7 @@
     "filter_expression"
   ],
   "id": "search-engine-config-icons",
-  "last_modified": 1797638461917,
+  "last_modified": 1797724870911,
   "schema": {
     "description": "This schema contains the structure of data for search engine icons which built from search-engine-config-v2. The associated remote settings collection is search-config-icons.",
     "oneOf": [
@@ -65,8 +65,8 @@
   "signature": {
     "mode": "p384ecdsa",
     "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-    "ref": "2n77ixjglelc8182zot0x5v4s8",
-    "signature": "TT-U9XCxGmgNSsu9CNuxslbwjjsn-JZrLMo75l4q7PZXbpRMUAtqZxFcWw_qD4kAI00yAmf9fnGCLlv_NV58gd4ObjlaJ6IgD4YjTs7ynadVJYyLf8GGWnAxUP9xOczO",
+    "ref": "1io5anivll84u3bi3lasmruw4e",
+    "signature": "djw-sbdhaFmgjY_lpizd67K7qdB1SS-bCXiY8QtVivPhOPHctYYDZkyqypk7GLgt7QKhuNABOy_9CLWMmnYMZ3mTnHg5_43qnLtlvRpb7FODbQH1lG2ZDN3FJnz7lRc8",
     "signer_id": "cas_new_remote-settings",
     "type": "contentsignaturepki",
     "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
@@ -75,8 +75,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "2n77ixjglelc8182zot0x5v4s8",
-      "signature": "TT-U9XCxGmgNSsu9CNuxslbwjjsn-JZrLMo75l4q7PZXbpRMUAtqZxFcWw_qD4kAI00yAmf9fnGCLlv_NV58gd4ObjlaJ6IgD4YjTs7ynadVJYyLf8GGWnAxUP9xOczO",
+      "ref": "1io5anivll84u3bi3lasmruw4e",
+      "signature": "djw-sbdhaFmgjY_lpizd67K7qdB1SS-bCXiY8QtVivPhOPHctYYDZkyqypk7GLgt7QKhuNABOy_9CLWMmnYMZ3mTnHg5_43qnLtlvRpb7FODbQH1lG2ZDN3FJnz7lRc8",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
@@ -84,8 +84,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "32cui36k98www2hux8pb5xm8ea",
-      "signature": "3MzSEsfCVP5xlZWSK8ifWaSrG4wlhOW_sPIpV6kSWCm_sM_k1fw3GqwU1NvwylNFWfXfYgP7tcGNcs9OwjVhJNxDpkN6hP3W8_6ecAaCOzNo01392Z8F-eHno-yQWsFd",
+      "ref": "1obgh5vdevv062uacj73f8tgr",
+      "signature": "bTYhgGofhQJgOeo99rGIzN4sDDbO0KA0TCh4rs_nxcEUkoGV4fS4Gkb1_J8lWd-z_okBcA5VYQy7NdVDzUofXYQMps77Q32IRTfT_NDJ-SHKbZ1nzpLdU2_66jZo5OT8",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
