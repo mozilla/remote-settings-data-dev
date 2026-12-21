@@ -1,10 +1,11 @@
 {
-  "description": "gpu (Android nightly): libc.so | mozilla::media::EnumerateNdk(mozilla::media::(anonymous namespace)::NdkCodecStore const&, nsTString<T> const&, mozilla::VideoInfo const&, int, mozilla::Maybe<T> const&)",
+  "description": "main (Mac beta): AsyncShutdownTimeout | Places Clients shutdown | sanitize.js: Sanitize on shutdown",
   "hashes": [
-    "7b8c7bb809fb0b03dc3dce169f7ee5c19438a8a0cef1ed4d87ea4c9ecaa8d6f2",
-    "17b976c2defa909cdf436dca17a9cc406e42d5421c89cba892b3919dad5f0636"
+    "17b6eda2611f9eb0b53677073573228f3efc805138f0a1c44c507de3e4a44250",
+    "c4120a60006c62098979f4bb515cfcf10f3023c55f70e14bc2366726b813fbfb",
+    "c3ebe1bd04955325b95a5e34e80ca389502b72c54e2ec9aec5316b67e25efc63"
   ],
   "id": "id-046",
-  "last_modified": 1797756335666,
-  "schema": 1797755516199
+  "last_modified": 1797843977180,
+  "schema": 1797843094853
 }
