@@ -1,11 +1,9 @@
 {
-  "description": "main (Linux beta): __syscall_cancel_arch",
+  "description": "rdd (Windows beta): RtlpReportHeapFailure | RtlpFreeNTHeapInternal | RtlFreeHeap | _free_base | free | _aligned_free | av_free | av_freep | libdav1d_user_data_free | dav1d_ref_dec",
   "hashes": [
-    "12ffd04a153810bff4fa20c7520ee31832c5ad1d9d4d0b262c9a4ac5aa6dff49",
-    "a1441e6ff935ed665ba5c54ac7f5eae3a7a8392b4b9fdbc448e3c4d5ad1f553e",
-    "acede7e32372ed7122d39747b022972ba6676488cd743359f239ea061917e3be"
+    "011675926ade3e5ac0c05cac076ccf4370560ac89494b7823975334d0fd31854"
   ],
   "id": "id-242",
-  "last_modified": 1797756333993,
-  "schema": 1797755868725
+  "last_modified": 1797843975514,
+  "schema": 1797843469568
 }
