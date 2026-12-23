@@ -1,9 +1,16 @@
 {
-  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::WritableStreamDefaultWriterEnsureReadyPromiseRejected",
+  "description": "main (Windows nightly): mozilla::net::nsHttpTransaction::Init",
   "hashes": [
-    "541d2fd83495ec6b89101c35196ab5c20c7b9cce2224afa52bda7a4aee16083a"
+    "b44e10bb7f325ce020f64aa5ff5821c030beb58b57d6abc7ae12fb8465d32dfa",
+    "5fb937da8a2f46b086090ba350ff8dbabc0c4d00a1d7b9d7770e6de1592b217d",
+    "948634d6c15282cae03e8d63175c5753769e1796cf3c9ec3e3fdf2df53eb2788",
+    "bf5b0375c31709fa04cca1f99d53b61f53df57ef35c590285e94883d9ec61f9f",
+    "8f89326ac7410268d81e5c8406e67426013cec59e67c6af45a7b6711ad770129",
+    "80d7fba598e1acba41878e839386663a299e4a557892cecc7db4085a7f6745fa",
+    "eff68e3b9b3a03b82972ffb88a5acc391e22871949f82036174a0c072a3b15cd",
+    "53937a7cf43b6daaaf2508b4e098256af83a2ab27a679f5692d6dfdf3f45bb21"
   ],
   "id": "id-478",
-  "last_modified": 1797843974570,
-  "schema": 1797843927544
+  "last_modified": 1798016164072,
+  "schema": 1798016134430
 }
