@@ -1,9 +1,10 @@
 {
-  "description": "main (Mac nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | nsDocShellLoadState::nsDocShellLoadState",
+  "description": "utility (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
   "hashes": [
-    "ae2cfd636329ded66491a8f89bdc1c2ba097e3d3f5cae8fc4135df7347a3b482"
+    "80764491ba9b19fa2abae550a859067734e89330998a6f1177d829d42af3aec1",
+    "c69b51d4f3916ff6a6d1f9a300a12f80353a7ec8abed56dc4976fadcff75843f"
   ],
   "id": "id-485",
-  "last_modified": 1798016166588,
-  "schema": 1798016147633
+  "last_modified": 1798103721273,
+  "schema": 1798103701472
 }

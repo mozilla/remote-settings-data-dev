@@ -1,9 +1,10 @@
 {
-  "description": "content (Mac nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::SetUpReadableStreamDefaultController",
+  "description": "content (Linux nightly): js::Nursery::setDirectForwardingPointer",
   "hashes": [
-    "249e3af23ef0427b75551dbaa2b926962e340e22abb1644f65032b2755168325"
+    "650bb0cbe22181d4959194ff48eba7fec80dfcca82eaaa9c519cc52014e8bd48",
+    "1f1e116c417686d8933de7517185eddba176aaa68b8d4d33b3d3c48dc7622e78"
   ],
   "id": "id-412",
-  "last_modified": 1798016167866,
-  "schema": 1798016007374
+  "last_modified": 1798103722463,
+  "schema": 1798103569315
 }

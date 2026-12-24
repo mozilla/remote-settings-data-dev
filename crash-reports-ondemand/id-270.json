@@ -1,10 +1,12 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
+  "description": "main (Android beta): OOM | unknown | NS_ABORT_OOM | NS_InvokeByIndex",
   "hashes": [
-    "459418ab02679dcc469b7bf68cb96d27bdb8ff4ec1176fe652a36dd05fef7b21",
-    "4d9d4055b005ac67ab8035173fb7d255c69bfe0cfa1835d34f99cd71f609aa1c"
+    "d4402fce1653ed32f2f5cad588a0e053a9495ac820a748a4d917b9d57387a832",
+    "983aa1e0bb7846a7de5a68389f8b3446910d17cb85299717c342c1705426c063",
+    "69147671dab3242eb3fe070157d95be1ab97481976afe84f48e4ce2e8ff7be25",
+    "e35f8915c2efa1bed643f2a7077ae849e35137351c8a9a28daf0d389b3269f50"
   ],
   "id": "id-270",
-  "last_modified": 1798016167223,
-  "schema": 1798015738065
+  "last_modified": 1798103721852,
+  "schema": 1798103311315
 }
