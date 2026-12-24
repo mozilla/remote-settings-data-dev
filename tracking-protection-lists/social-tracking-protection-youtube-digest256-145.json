@@ -6,16 +6,16 @@
   "ExcludedCategories": [],
   "Name": "social-tracking-protection-youtube-digest256",
   "Type": "Tracker",
-  "Version": 1797988205,
+  "Version": 1798074604,
   "attachment": {
     "filename": "social-tracking-protection-youtube-digest256",
-    "hash": "d817877b5fc9669554a84b26a541e2938c6b3ee72f0be39ddd689c992630ed82",
-    "location": "main-workspace/tracking-protection-lists/20261223011518--social-tracking-protection-youtube-digest256-145--e4d5be22-b3a0-4365-873e-bd4d11d4b796",
+    "hash": "664879382fefb5992e4eb7cc8e449083172275f9ae57081c478c7cb4af25870c",
+    "location": "main-workspace/tracking-protection-lists/20261224011546--social-tracking-protection-youtube-digest256-145--b4dcdd4a-521e-4a61-8ea9-018ced5357a5",
     "mimetype": "text/plain",
     "size": 115
   },
   "filter_expression": "env.version|versionCompare(\"145.0a1\") <= 0",
   "id": "social-tracking-protection-youtube-digest256-145",
-  "last_modified": 1797988603155,
-  "schema": 1797988516809
+  "last_modified": 1798075039453,
+  "schema": 1798074944792
 }
