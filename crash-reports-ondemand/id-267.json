@@ -1,9 +1,20 @@
 {
-  "description": "gpu (Android beta): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | <.plt ELF section in liblgpllibs.so> | <.plt ELF section in liblgpllibs.so> | <.plt ELF section in liblgpllibs.so> | libc.so ...",
+  "description": "main (Windows nightly): mozilla::net::LoadInfo::SetReservedClientInfo",
   "hashes": [
-    "05264d6b0e72759a06566b2759d701200f2096d35903eeae76d30a85d9805e32"
+    "3643e3693be6b3677962124088b32054c1d828eeba57f44187bc1ee13c12fa58",
+    "da0167af2dff6009d18b7731001b73554b83e72d1b275d304144a56fbc165913",
+    "213043cb45db2c7cc090e881a4753080f3cae9cd93d6e9436b7ec3b62532f929",
+    "463293e84eec34062e86fc4d1a10270bec83679677df960fe4a116019c3af9fb",
+    "508561cb89b90db07abd768e8d4d2c2714e69a34d0f6140109557fd2d721c462",
+    "1ccc0bcc7ba23333d306fa18aeeb19de492538dd6ea3def199cc762dcac7dc9e",
+    "17dd4ee924cecac4371115cdd1fef8d25a8540dd58ed1bff8f0f14eb340bf80f",
+    "c77f6694f79dda3c14e60a39ea1163e1a81184a3d9b45507d62360099737db4a",
+    "db1520b3a1694676e97b7bf16edbd30b93e96f378326b47df7d377275d496212",
+    "745484d8dca7898aaff349ea4e2d96367e9d0adaedf470547611247ad37326f6",
+    "0ce1989eb8ad302ce17dc8f5dfc6a09f98855c40ea5228a8af6aac980ebf0115",
+    "24d7b8f93713c899b982c899fa16e980602fa4f0c1b47ca834e0595547c336f4"
   ],
   "id": "id-267",
-  "last_modified": 1798016164602,
-  "schema": 1798015732549
+  "last_modified": 1798103718961,
+  "schema": 1798103304187
 }
