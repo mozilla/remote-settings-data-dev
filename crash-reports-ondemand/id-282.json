@@ -1,10 +1,12 @@
 {
-  "description": "content (Linux nightly): js::ObjectSlots::isSharedEmptySlots",
+  "description": "content (Windows nightly): js::gc::MarkingTracerT<T>::eagerlyMarkChildren",
   "hashes": [
-    "ff1795cadf8457a47690dcafaa29a1f92edb4185f932a16e755d2841ecc8c28a",
-    "33c929838bcec91aca8f172435e6c8a830bfe222ef60e031256331faaf3feb02"
+    "ffca8d8e115f0b3a7ab13481095049d450439c7d05bf572bea41543a100d0ac3",
+    "ad402dccfe5081d3bc0392e736a8e7714e3cd61f6f280725eb952d7095542194",
+    "11d2e3cad610d99a13772b0da4850768b3eb39fc2c4201cad3e9089b7c588634",
+    "4bd23d6ec6b5ef82d8cb8effa9385c6e1dd9610449b6b95d2b775c4655c6abb6"
   ],
   "id": "id-282",
-  "last_modified": 1798103719043,
-  "schema": 1798103332788
+  "last_modified": 1798274719747,
+  "schema": 1798274331462
 }
