@@ -7,16 +7,16 @@
   "ExcludedCategories": [],
   "Name": "content-cryptomining-track-digest256",
   "Type": "Tracker",
-  "Version": 1798161005,
+  "Version": 1798247404,
   "attachment": {
     "filename": "content-cryptomining-track-digest256",
-    "hash": "dc2a3cebf4c058f60e8aaf9f81918f1bc4cf1aec9afb4b4e7b28ea37a13d1971",
-    "location": "main-workspace/tracking-protection-lists/20261225011604--content-cryptomining-track-digest256-145--b2d43fee-bf86-4c79-a4a5-df335bf0e5d6",
+    "hash": "364d55a620a109ddaac2b3478de27ff57fa1816633a2de576e54f10c0ffc3483",
+    "location": "main-workspace/tracking-protection-lists/20261226011555--content-cryptomining-track-digest256-145--d7e835a7-360e-47de-8269-fc57f9a018a8",
     "mimetype": "text/plain",
     "size": 83
   },
   "filter_expression": "env.version|versionCompare(\"145.0a1\") <= 0",
   "id": "content-cryptomining-track-digest256-145",
-  "last_modified": 1798161429281,
-  "schema": 1798161362811
+  "last_modified": 1798247815043,
+  "schema": 1798247753723
 }
