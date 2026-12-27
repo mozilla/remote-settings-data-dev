@@ -5,7 +5,7 @@
   },
   "bucket": "thunderbird-preview",
   "id": "sandbox",
-  "last_modified": 1798243228423,
+  "last_modified": 1798329634500,
   "schema": {
     "properties": {
       "attachment": {
@@ -71,8 +71,8 @@
   "signature": {
     "mode": "p384ecdsa",
     "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEQqiS/XcvBk5JVkIqX2x3gPOSDUKilkD5wgTA28uBQ/4oLGVsdZYonVvnqFK0lulFCZyNkQM4iKErNXV3R+pYJOCNk5RYW3qfAOvibmwX1s73UQS5hhksq+Q0PAlVy7s6",
-    "ref": "2zn5o2v0jy5g72i9fmmk0r4uog",
-    "signature": "djnAG7cOOUt-i4b-5WMTLlqLwG8OcTUdgYpHxS9cIj5FgouDeRlNmOuqTQpt7oM4SiPU931rbs79cJH15klS4Ix0uwJMtJWp8iXHxOll0AMvcr1OAZzE_2ji_WMfo81X",
+    "ref": "2uya8zl2sy9mo27t5zag3hn9wv",
+    "signature": "gSAURl5bOxh1M6jKUik7Qp9aOiMa9g4hGytnOxQM54S5K1BG7Nbdx-27lHS5Z472tAqdKkqaJR5TpP3MqyzfsgvKRZVdvuBq4Ur1LgbY4oRJgYb9bucDG7BOEVSacsK1",
     "signer_id": "thunderbird_202611",
     "type": "contentsignaturepki",
     "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/thunderbird.content-signature.mozilla.org-2027-02-03-18-01-07.chain"
@@ -81,8 +81,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEQqiS/XcvBk5JVkIqX2x3gPOSDUKilkD5wgTA28uBQ/4oLGVsdZYonVvnqFK0lulFCZyNkQM4iKErNXV3R+pYJOCNk5RYW3qfAOvibmwX1s73UQS5hhksq+Q0PAlVy7s6",
-      "ref": "2zn5o2v0jy5g72i9fmmk0r4uog",
-      "signature": "djnAG7cOOUt-i4b-5WMTLlqLwG8OcTUdgYpHxS9cIj5FgouDeRlNmOuqTQpt7oM4SiPU931rbs79cJH15klS4Ix0uwJMtJWp8iXHxOll0AMvcr1OAZzE_2ji_WMfo81X",
+      "ref": "2uya8zl2sy9mo27t5zag3hn9wv",
+      "signature": "gSAURl5bOxh1M6jKUik7Qp9aOiMa9g4hGytnOxQM54S5K1BG7Nbdx-27lHS5Z472tAqdKkqaJR5TpP3MqyzfsgvKRZVdvuBq4Ur1LgbY4oRJgYb9bucDG7BOEVSacsK1",
       "signer_id": "thunderbird_202611",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/thunderbird.content-signature.mozilla.org-2027-02-03-18-01-07.chain"
@@ -90,8 +90,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEQqiS/XcvBk5JVkIqX2x3gPOSDUKilkD5wgTA28uBQ/4oLGVsdZYonVvnqFK0lulFCZyNkQM4iKErNXV3R+pYJOCNk5RYW3qfAOvibmwX1s73UQS5hhksq+Q0PAlVy7s6",
-      "ref": "1atef7tuej6ch3m7pvchxjfkch",
-      "signature": "IRrS13FMzEbb8D0bQKdH9-yUk5AI1z2sWoz3u-9WhQqlpxzt9iXrAYTll8UqZF5kHcmE4_UpkEpMqfQV2M6XBXx6e8edsBIxOB8RRVR26qIVT3h9vMnc2timZKLW_u7M",
+      "ref": "3e4av26s3bmde24kdj3zyjhlyc",
+      "signature": "LkOuMjDxzNYVbhpQTcs70GoqpyXLhs0tVU473Luf-WoIeeA_Eg9BchPnWoMrUtm28JyMpWVJ0JUEzVRRQ06fQbsKRHbAKshFyzXZx8nqgMN1CtnA1foZy6RKdHm_1iMS",
       "signer_id": "thunderbird_202611",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/thunderbird.content-signature.mozilla.org-2027-02-03-18-01-07.chain"
