@@ -1,10 +1,12 @@
 {
-  "description": "gpu (Android beta): <mozglue_static::panic_hook as core::ops::function::FnOnce<>>::call_once",
+  "description": "content (Windows nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::TransformStream::SetBackpressure",
   "hashes": [
-    "a859366a19296b1aa1860e81fbbe33e3d335f58288314cd1cf385325be5977f8",
-    "21474c0967f54ffb04c4c72783387c79591099686508046eb7510689a9417c42"
+    "c7ce815133bc0464cc0213f44c98dc7b10176ef4c482619db32b5af7555c783a",
+    "28d7d8442d47574aa9207af1d1f1799b4c151266948f23f39e616167cb275636",
+    "5975094b0946cf92683a5a51638f3b86947ee7c0378fe44d3f4864d9b456849f",
+    "eb8364beab6c9b6d096f1dfccf8353670c9bc6b5eb4d5bb24571569f54998748"
   ],
   "id": "id-133",
-  "last_modified": 1798274722601,
-  "schema": 1798274060002
+  "last_modified": 1798361134725,
+  "schema": 1798360461199
 }
