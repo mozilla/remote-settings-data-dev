@@ -1,9 +1,9 @@
 {
-  "description": "content (Android nightly): libc.so | <.plt ELF section in libxul.so> | <.plt ELF section in libxul.so> | <.plt ELF section in libxul.so> | mozilla::MonitorAutoLockBase<T>::Wait",
+  "description": "gpu (Linux release): huge_dalloc | InfallibleAllocPolicy::free_<T> | mozilla::BufferList<T>::Clear",
   "hashes": [
-    "40ca69fea4f11786026a9c0b6da8bc17931727c8ace5445c5eecc1976f92f08f"
+    "c2a9782a60e92b71b8f06166289101b8fcd942c48123941df4e64feb0f304ece"
   ],
   "id": "id-217",
-  "last_modified": 1798361134514,
-  "schema": 1798360623060
+  "last_modified": 1798447540663,
+  "schema": 1798447025128
 }
