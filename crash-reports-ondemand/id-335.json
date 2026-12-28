@@ -1,9 +1,9 @@
 {
-  "description": "rdd (Windows nightly): arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | je_free | nsTArray_Impl<T>::~nsTArray_Impl | mozilla::AutoTaskDispatcher::~AutoTaskDispatcher",
+  "description": "content (Mac nightly): Abort | NS_DebugBreak | nsDebugImpl::Abort | _NS_InvokeByIndex",
   "hashes": [
-    "568cfa907790e86af624dc6b3d8bc60399221c0e31df2c540ab4a9cc1b03c240"
+    "634e2cdf774c0c8eaf3bc6afcd762c836b7c399f5009f3b936734f759078551b"
   ],
   "id": "id-335",
-  "last_modified": 1798361131561,
-  "schema": 1798360842337
+  "last_modified": 1798447537608,
+  "schema": 1798447242058
 }
