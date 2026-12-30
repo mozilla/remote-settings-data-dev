@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "blocklists",
+      "collection": "addons-bloomfilters",
+      "host": "remote-settings-dev.allizom.org",
+      "id": "4cdda23b-ef87-1d29-11c3-68d8dd339636",
+      "last_modified": 1798612513546
+    },
+    {
       "bucket": "main",
       "collection": "content-classifier-lists",
       "host": "remote-settings-dev.allizom.org",
@@ -34,13 +41,6 @@
       "host": "remote-settings-dev.allizom.org",
       "id": "490beab1-314c-7631-f6cc-f1e57ee697dd",
       "last_modified": 1798593472127
-    },
-    {
-      "bucket": "blocklists",
-      "collection": "addons-bloomfilters",
-      "host": "remote-settings-dev.allizom.org",
-      "id": "4cdda23b-ef87-1d29-11c3-68d8dd339636",
-      "last_modified": 1798569312455
     },
     {
       "bucket": "main-preview",
@@ -2055,5 +2055,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1798596611978
+  "timestamp": 1798612513546
 }
