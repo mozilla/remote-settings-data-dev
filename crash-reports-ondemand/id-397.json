@@ -1,9 +1,12 @@
 {
-  "description": "utility (Windows nightly): strlen | core::ffi::c_str::strlen::runtime",
+  "description": "gpu (Windows nightly): amdxx64.dll | RtlpLowFragHeapAllocFromContext | RtlpAllocateHeapInternal | amdxx64.dll",
   "hashes": [
-    "d4a67cfe2508bb2a930860edb7849d093a34ec05b3d6bca0a25908ee77135a29"
+    "34d30b0a07fd9f6947256d74cf5997d35cb49a4242335e2c777ed5859d1ce2c2",
+    "4a86802247f1488313ce02e92abfdbf1d9d747403c3e35f1f21a0aefafb979ed",
+    "dae57589ee279e0ed62d2b2aa0e25ace661a9c4261cb6a229e6fbfa969424567",
+    "5ae4cf9452b4f269362c2adafce7b92a4ae11732c13294ec144b650af0b1b7c9"
   ],
   "id": "id-397",
-  "last_modified": 1798621598299,
-  "schema": 1798621412084
+  "last_modified": 1798708584315,
+  "schema": 1798708396429
 }

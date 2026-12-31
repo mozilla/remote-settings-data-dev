@@ -1,10 +1,10 @@
 {
-  "description": "rdd (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
+  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
   "hashes": [
-    "f8d44aa1393c540e7acb7ad8e8a9cae7199632af9eea328af2e3e3471857d881",
-    "8522659c06a011b6d7c144e19b21193e315ce90956e2c57e7aa7aee0f550f938"
+    "456569444fe2420f387d1255a99769fd7fbead23b010c4caa03b501795797124",
+    "2b4d464b118d16d6445b4f3e424a4960309544cf80f9e229e9e9f049ee95507e"
   ],
   "id": "id-149",
-  "last_modified": 1798621597497,
-  "schema": 1798620902788
+  "last_modified": 1798708583344,
+  "schema": 1798707905829
 }
