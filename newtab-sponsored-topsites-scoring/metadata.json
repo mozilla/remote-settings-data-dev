@@ -4,7 +4,7 @@
     "id"
   ],
   "id": "newtab-sponsored-topsites-scoring",
-  "last_modified": 1798588843927,
+  "last_modified": 1798675242952,
   "schema": {
     "properties": {
       "allowed_targets": {
@@ -26,33 +26,82 @@
       },
       "lookback_days": {
         "description": "The number of days to lookback when scoring",
-        "minimum": 0,
+        "maximum": 100,
+        "minimum": 1,
         "title": "Lookback Days",
         "type": "integer"
       },
       "normalization_cap": {
         "description": "Controls the normalization of all the related domains ensuring different sized lists remain comparable",
-        "minimum": 0,
+        "minimum": 1,
         "title": "Normalization Cap",
         "type": "integer"
       },
       "privacy_parameter": {
         "description": "The differential privacy parameter by which Laplace noise applied to each score will be scaled inversely proportional",
-        "minimum": 0,
+        "maximum": 300,
+        "minimum": 1,
         "title": "Privacy Parameter",
         "type": "integer"
       },
       "recency_halflife_days": {
         "description": "Controls how quickly older visits lose influence",
-        "minimum": 0,
+        "minimum": 1,
         "title": "Recency Half-life Days",
         "type": "integer"
       },
       "repeat_visit_weight": {
         "description": "Controls how repeated visits to the same domain on the same day contribute to the score",
+        "maximum": 99,
         "minimum": 0,
         "title": "Repeat Visit Weight",
         "type": "integer"
+      },
+      "strategies": {
+        "additionalProperties": {
+          "additionalProperties": false,
+          "properties": {
+            "lookback_days": {
+              "maximum": 100,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "normalization_cap": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "privacy_parameter": {
+              "maximum": 300,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "recency_halflife_days": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "repeat_visit_weight": {
+              "maximum": 99,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "trend_days": {
+              "minimum": 1,
+              "type": "integer"
+            }
+          },
+          "type": "object"
+        },
+        "description": "A map of alternative scoring parameter sets",
+        "title": "Strategies",
+        "type": "object"
+      },
+      "target_strategies": {
+        "additionalProperties": {
+          "type": "string"
+        },
+        "description": "Maps a target key to a strategy name. Targets not listed use the top-level values.",
+        "title": "Target Strategies",
+        "type": "object"
       },
       "targets": {
         "additionalProperties": {
@@ -67,7 +116,7 @@
       },
       "trend_days": {
         "description": "The number of lookback days to evaluate the trend and adjust the private relevance scores",
-        "minimum": 0,
+        "minimum": 1,
         "title": "Trend Days",
         "type": "integer"
       }
@@ -89,8 +138,8 @@
   "signature": {
     "mode": "p384ecdsa",
     "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-    "ref": "66b9mzybdkil3vzb9tynxu31o",
-    "signature": "CnVOrIz2sE_VIcieSizwniUpwUAapFu6n_E7303MHiNiUXhJfaMISEhChtguYxaoI5hrs5R7immYdJoC_DQ_LuAe3kyebIWwRKeMChW4cu-F5p4ADA4UcSSFt2hivQbM",
+    "ref": "85z1at6y1m6d160021pd9ss89",
+    "signature": "nRxwF6JNz9aq75uMLCc_3DuCv6ZyTffluTFlmqzs5P4i0sJAiy3cRh__X7aqN0e4j7Gs-wyYadD0Xrp-Dz3KR93DLsY6e6Vs7iZmnSa5BpSgk4iHw1iYvycn4kS0k978",
     "signer_id": "cas_new_remote-settings",
     "type": "contentsignaturepki",
     "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
@@ -99,8 +148,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "66b9mzybdkil3vzb9tynxu31o",
-      "signature": "CnVOrIz2sE_VIcieSizwniUpwUAapFu6n_E7303MHiNiUXhJfaMISEhChtguYxaoI5hrs5R7immYdJoC_DQ_LuAe3kyebIWwRKeMChW4cu-F5p4ADA4UcSSFt2hivQbM",
+      "ref": "85z1at6y1m6d160021pd9ss89",
+      "signature": "nRxwF6JNz9aq75uMLCc_3DuCv6ZyTffluTFlmqzs5P4i0sJAiy3cRh__X7aqN0e4j7Gs-wyYadD0Xrp-Dz3KR93DLsY6e6Vs7iZmnSa5BpSgk4iHw1iYvycn4kS0k978",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
@@ -108,8 +157,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "2g096nno56ixz3q34xlk6add6w",
-      "signature": "XbA223x-NR6uTND7FrbdWAYzx-3LKtjS90rSmKhX9Ii13CQpi0dHYecF_rd8_0tv-dsk-q_GmSs8fv7bkFb9O9XRS5Ri6vkRH7C5ZiBZL_Wdi6_M7Zi8gc3oawxhfF9b",
+      "ref": "266damjr6r0793schu9ysyddbw",
+      "signature": "hsnczjkUID53dFrkjL0LQDpFSYmQc7PkTAXDkIhNl7E8nJaxfPaw0NBbcaGXDgONa5C1ymzX53kAmd_FlkfiREVRpPvEEMAxV14b0QeJ7ezMoVNIBc6z9c9FtvfFBzGO",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
