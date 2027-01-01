@@ -10,7 +10,7 @@
     "filter_expression"
   ],
   "id": "search-config-icons",
-  "last_modified": 1798675239093,
+  "last_modified": 1798761639893,
   "schema": {
     "description": "This schema contains the structure of data for search engine icons which built\nfrom search-config-v2. The associated remote settings collection is\nsearch-config-icons.",
     "properties": {
@@ -95,31 +95,31 @@
   },
   "signature": {
     "mode": "p384ecdsa",
-    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-    "ref": "rqo7su1iel1n20lmfss5haax2",
-    "signature": "bi0j-qrSkFBsloFAIdEgcPOJZ1IWOAtWjQo9H_TBB93f6IO3waXtYsWd0KS1WyaBtExG4y7gZdQ_DreTlil_TRllBpr79KQW2bTBuxUG_uH30STqD-_fQWg1LgWzbU0o",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEzfDdlch3ccT7+ENd9g1OmHfeaOGyn9pa7n6H/RLa/V3hdk6dPbujLFWiZyNDroxuQJSeR6ryIGxJXxSg1rIz/P7tkY5hTYykdcaPBwXspaNNyukd+WinLMVjF/p/NUCM",
+    "ref": "3ifrs2d3uhyg02k7vedt90gg0z",
+    "signature": "rON0ed3QWUSsTTC2OVBKUawHyNGffxXdfPlgtl6RFWigGvYxRnGFTXtglIsGIXcHHz6rjtOlG23oodxHlOEng6GynEJ9-Zbe3LOibfRy4frVB9ALQzGO_13nRR5F3vPL",
     "signer_id": "cas_new_remote-settings",
     "type": "contentsignaturepki",
-    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+    "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-02-19-18-01-48.chain"
   },
   "signatures": [
     {
       "mode": "p384ecdsa",
-      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "rqo7su1iel1n20lmfss5haax2",
-      "signature": "bi0j-qrSkFBsloFAIdEgcPOJZ1IWOAtWjQo9H_TBB93f6IO3waXtYsWd0KS1WyaBtExG4y7gZdQ_DreTlil_TRllBpr79KQW2bTBuxUG_uH30STqD-_fQWg1LgWzbU0o",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEzfDdlch3ccT7+ENd9g1OmHfeaOGyn9pa7n6H/RLa/V3hdk6dPbujLFWiZyNDroxuQJSeR6ryIGxJXxSg1rIz/P7tkY5hTYykdcaPBwXspaNNyukd+WinLMVjF/p/NUCM",
+      "ref": "3ifrs2d3uhyg02k7vedt90gg0z",
+      "signature": "rON0ed3QWUSsTTC2OVBKUawHyNGffxXdfPlgtl6RFWigGvYxRnGFTXtglIsGIXcHHz6rjtOlG23oodxHlOEng6GynEJ9-Zbe3LOibfRy4frVB9ALQzGO_13nRR5F3vPL",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
-      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-02-19-18-01-48.chain"
     },
     {
       "mode": "p384ecdsa",
-      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEum9/8gs1XsvsSpdMOUKtBaQqvxDKHAN2fyNK0n/TupndBMCx30Bi/x8vaH5NoK9k7Srm+5si/wveNIicH3bpKcO5L3Xn6iPCkXxM1h+64wBG0VzD+J/gYgcjz8Kj15h/",
-      "ref": "2nc7wohazgqart1cphcv8kuei",
-      "signature": "MrOInXl375yJ7CDcH5YGOPXz9vu0bx3U33q5Q-hs4-adu9XSBs9M2yY5aBWigsUDPUWfT2jlCpKfVc3SBbxrUX2NaBt_E1idod2QV42Wk2vjA1eL8EWs7xZov742Egoy",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEzfDdlch3ccT7+ENd9g1OmHfeaOGyn9pa7n6H/RLa/V3hdk6dPbujLFWiZyNDroxuQJSeR6ryIGxJXxSg1rIz/P7tkY5hTYykdcaPBwXspaNNyukd+WinLMVjF/p/NUCM",
+      "ref": "3vmq5lqivrex2eev7ubi2sqf1",
+      "signature": "G4J-FHHlja9KnZ651v-8nuc3w2kMhwj1CfMFxXBv8_uVSyG95CKSWDfpoKd54zip9CpO1jH1FwlxqlMwCy7rzHSb7zQhDNnm6FCphKnWneys1culXg76orMmNzrupXb7",
       "signer_id": "cas_new_remote-settings",
       "type": "contentsignaturepki",
-      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-01-29-22-37-20.chain"
+      "x5u": "https://content-signature-2-cdn.allizom.org/g/chains/cas_new/remote-settings.content-signature.mozilla.org-2027-02-19-18-01-48.chain"
     }
   ],
   "sort": "-last_modified"
