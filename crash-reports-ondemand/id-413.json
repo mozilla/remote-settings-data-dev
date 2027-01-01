@@ -1,9 +1,10 @@
 {
-  "description": "rdd (Windows nightly): mozilla::MozPromise<T>::ThenValueBase::ResolveOrRejectRunnable::Run",
+  "description": "content (Linux beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | mozilla::dom::DocumentOrShadowRoot::OnDeleteAdoptedStyleSheets",
   "hashes": [
-    "6d9de98c18b177de6c7b8934ef5dabbafaf64496de05d4421a86c88dde2970f7"
+    "deddfd52080fa11197cbe3c1d053da4eab02e9c3ba36daf8462dcbddf7502f6d",
+    "ff665a6a9a8aeb417e77e90aee2f85577015e52f2a2e4ea08c987e96dc839c0c"
   ],
   "id": "id-413",
-  "last_modified": 1798708584498,
-  "schema": 1798708427058
+  "last_modified": 1798793163636,
+  "schema": 1798793009811
 }

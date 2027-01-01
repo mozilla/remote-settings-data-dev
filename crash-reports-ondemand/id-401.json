@@ -1,9 +1,11 @@
 {
-  "description": "gpu (Android beta): OOM | large | NS_ABORT_OOM | mozilla::layers::SharedSurfacesParent::Add",
+  "description": "main (Mac nightly): AsyncShutdownTimeout | AddonManager: Waiting to start provider shutdown. | AddonRepository Background Updater",
   "hashes": [
-    "1843c4e92ea142069be40baa68aed179e277c51e6d740e4f9ce6c15c038898e4"
+    "4d630a4d2f3e066e6805501b5ab1b22d02b628bef5034051a1325b9babede396",
+    "fa02fd66dd50d744d8940cfff8041e85d6e1e115426edd0a4fdda7b5807ce9b0",
+    "bd10719f591a984051815f7097c2aef1186f2a8b288b12e31746a1fdc86ec634"
   ],
   "id": "id-401",
-  "last_modified": 1798708584405,
-  "schema": 1798708403916
+  "last_modified": 1798793163523,
+  "schema": 1798792987036
 }
