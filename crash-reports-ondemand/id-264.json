@@ -1,13 +1,20 @@
 {
-  "description": "main (Mac nightly): AsyncShutdownTimeout | profile-before-change | AddonManager: shutting down.",
+  "description": "main (Windows nightly): AsyncShutdownTimeout | Places Clients shutdown | sanitize.js: Sanitize on shutdown",
   "hashes": [
-    "9b690aaf93f0543e995951b327316c155d3e5264e4bd419991b99ca9872f6d0c",
-    "8a32083bb8a5082c3c0bd2cf86470d2597c1ee4b6decbaa638105288ef320f69",
-    "7a634a9791b1bcaf0d346195b7d93441433081805d0c808e70aef32a5beffb83",
-    "77db9943c18bcf1b78166fa91f04bebcf071933c56bbe7c3c24d3b52f47b7e8e",
-    "9cc4ba2f0e6943970b354cd92333ffe480d6dc3584cdf4d13afdcb42e7c77737"
+    "3c8bab465335bd8cf93b002054064f0aca19f325f08cc2c593dfabbd52cea720",
+    "9ef26b0ff89e9804a706eeb4570596f9a92776c91d40ce56599c7e5ef2ec65e0",
+    "4f8992cc9ace80a43657ae015c8ebead43157c20ca4def6f7dba6c32e8dc5b05",
+    "f28515a28524cf3f86a6dd3d5aa8145fe7f3aaa2927c1a08ecacb98b6663c397",
+    "d739d9c43ef76c5a337c7129a7e1f6f5a05868504cf475f34eb47cf2c6dfc0dc",
+    "08d1b1ae6e07e4e178f13e65780ab241000994d977e10212931f233826c3f88a",
+    "c3f62724a9fab1e39b439a9670ed2f353ef60f369b87c5d041e8ded5a6a5fe30",
+    "ded866f950d26beeb80119eb6ba92d876181d71b6d068f9f80cfab8ac0546a5d",
+    "d90c80e2abec4ac803f332cd4004d7f1c469bd06bc0e6a5d5cec2a99ed16799b",
+    "b9f81fef24b80a6a75dcd82f57b242f22107d046503601fcefb3dbea5a24ad5b",
+    "5b9ec0409ce6940e7b85399237ea72300ec5c670e23b833da043711e0ad0204c",
+    "8bc99bcd877d08bc9ca748985a952393c720af4533c75496c82bdc12946a406e"
   ],
   "id": "id-264",
-  "last_modified": 1798793167104,
-  "schema": 1798792718256
+  "last_modified": 1798879552393,
+  "schema": 1798879116989
 }

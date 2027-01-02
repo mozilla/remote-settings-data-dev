@@ -1,21 +1,10 @@
 {
-  "description": "plugin (Windows release): widevinecdm.dll | mozilla::gmp::ChromiumCDMChild::RecvSetServerCertificate",
+  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
   "hashes": [
-    "6d8114ce5b9beb3c129b538220e41a1061121b47eff9ea75f987f0909dd29cca",
-    "49b820504ad7b7f22fb6b2edcbffda6d8c65bdc0c7033db3f04722c53ad5f355",
-    "b60cd43b4f1c112d295ddf643a3ef91d9288213d932a83958cdb71fa320ad8f6",
-    "d4d63b1447797bf228ac7532dd8405f9fbd993d3334fdd03301d71e398f1caab",
-    "6731f39d56ade9f95859a098c4dc0f1b59eb6ce6779132f445d2c4730aa8e2c5",
-    "09cd64ec86c867d78940247c39e8eb51d4a0dd5b3c213603f9f1e2151893f9a6",
-    "cd4f18d71ddb42fa3f2e2da26c32dec840b0f4b3306d309c35efb455acd1143c",
-    "963048a8d53860dfaba3ebee3f175b89c4088e82c7cf58c480fbdad597eaf853",
-    "951ddf2af8846d804da5d68c870793f7f3fdf013378f47e95fe62641500a36dc",
-    "bdceddb04b275ce7366d6f1664a3600e67290fb99ce6b38f23459c85eab0324c",
-    "d0b11c1b261afcc72b913870b8cacbd27f5a7a3ce863a6792bd8782b12a69b79",
-    "d783d8f245e1733d720825628210edf78925a3f49e550df78715a9563e26cd47",
-    "0b7bdb2f8fa0ba021e439e65d4fa8ca3188fd4fa2cfdf1dd603d31e968de711a"
+    "436b02498d365dbd34ae3affa7c2bc3393c65cd9a344b5bc5402db96bb9cbe10",
+    "9423b56623cc6a6417506e88a384646ed65bd1d3460b2599e979a7fb5b23513d"
   ],
   "id": "id-448",
-  "last_modified": 1798793165464,
-  "schema": 1798793073763
+  "last_modified": 1798879551171,
+  "schema": 1798879463244
 }
