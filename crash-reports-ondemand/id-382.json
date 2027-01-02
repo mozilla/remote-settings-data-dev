@@ -1,9 +1,10 @@
 {
-  "description": "utility (Windows nightly): <unknown in ntdll.dll> | RtlAllocateHeap | <unknown in ucrtbase.dll> | _dyn_tls_init",
+  "description": "plugin (Windows nightly): widevinecdm.dll | mozilla::gmp::ChromiumCDMChild::RecvDecryptAndDecodeFrame",
   "hashes": [
-    "860c4cbf0a40dc41d7e4972f551aada78c02cbaea1d74766f80725ba38e397e9"
+    "479c4d867256e334fc4eca8acfbc559c754aeac260aaa78b1dc25c9502e374e1",
+    "e45b4c5566bcbc259f071e296a1fcb68dbbbaccc34b0138560774a5ecac6ad39"
   ],
   "id": "id-382",
-  "last_modified": 1798793161770,
-  "schema": 1798792952148
+  "last_modified": 1798879548379,
+  "schema": 1798879341081
 }

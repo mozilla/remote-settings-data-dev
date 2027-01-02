@@ -1,10 +1,14 @@
 {
-  "description": "rdd (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
+  "description": "gpu (Windows nightly): __delayLoadHelper2 | _tailMerge_user32.dll | nsAppShell::StaticCreateEventWindow",
   "hashes": [
-    "f8d44aa1393c540e7acb7ad8e8a9cae7199632af9eea328af2e3e3471857d881",
-    "8522659c06a011b6d7c144e19b21193e315ce90956e2c57e7aa7aee0f550f938"
+    "437d4e2653461df642eee88fb02c23069a7bb8e0214fac20c3c2046957809b08",
+    "0c620ca9735d4a305fb3e98db809597ebc3344bbcb368389201c49aa708f77e2",
+    "f07f2fba1a37e711de8dafb959bd7f22e10995ddc64a344630d816d638674f5b",
+    "f37713d3e2e7c7bd3643d061d4047cac0afb69f9e6c4654faa3e9f7b41ff190a",
+    "d5c43ef26d88b81dd136ab194ed83ab070dce6b744716678eb908ee21e981923",
+    "792298bc74ce2fe7c6c1ae23b2baae4181bee6a29e47f0208132f97ab23ae494"
   ],
   "id": "id-265",
-  "last_modified": 1798793161975,
-  "schema": 1798792720082
+  "last_modified": 1798879548514,
+  "schema": 1798879118788
 }

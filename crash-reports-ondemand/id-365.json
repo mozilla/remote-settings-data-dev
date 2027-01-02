@@ -1,9 +1,9 @@
 {
-  "description": "utility (Mac release): nsTSubstring<T>::ReleaseData | nsTSubstring<T>::StartBulkWriteImpl | nsTSubstring<T>::SetLength | nsTSubstring<T>::EnsureMutable | nsTSubstring<T>::GetMutableData | IPC::ParamTraits<nsTSubstring<T> >::Read::{lambda#1}::operator() | IPC::ReadSequencePar...",
+  "description": "utility (Windows nightly): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | Windows.Media.Protection.PlayReady.dll | CRWLock::Release",
   "hashes": [
-    "93c0b896ac28b428a4fcf2b774c4d15f1de048211275a9c18c16fd1c88e5b074"
+    "72eb2d441d0ce162f28e955d2c89b639841282f5c561db2142b67868ce7fcdd8"
   ],
   "id": "id-365",
-  "last_modified": 1798793163734,
-  "schema": 1798792919139
+  "last_modified": 1798879549663,
+  "schema": 1798879307938
 }

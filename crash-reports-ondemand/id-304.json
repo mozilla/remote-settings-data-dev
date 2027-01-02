@@ -1,14 +1,9 @@
 {
-  "description": "gpu (Windows nightly): <unknown in igd10um64xe.dll> | CVertexShader::CLS::FinalConstruct",
+  "description": "rdd (Windows beta): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | IPC::ReadSequenceParamImpl | IPC::ReadSequenceParam | IPC::ParamTraits<nsTArray<T> >::Rea...",
   "hashes": [
-    "d452ed784971af10ff8db8fca992030bb1a7b1ff2ec05f8cc297e69f73ea69d1",
-    "17dd8f6e52a0614005de6ee19e815f12a2368e1637656dec5b339b6ec1d63090",
-    "37a1a535a65da866552d22861315d2b5d47c651cc224c8ade88377a6c5e39121",
-    "de84d1a372afb54e810cc5c386c364233f3fc4eb686d07b8a6e1ea36928cc63c",
-    "1aff9145fba67a1ea1b5c7e64810fc9967aec34b65c8bbc801c966675c265d2b",
-    "d82ec397db2aa20afbbd0b237cf119ec4f6ab8c50907b83d12c1c7c6406fb9e1"
+    "55f923bd58d75353e950882a6e4668114270543fb54000eb57f761ff80d6ec35"
   ],
   "id": "id-304",
-  "last_modified": 1798793162963,
-  "schema": 1798792797011
+  "last_modified": 1798879549125,
+  "schema": 1798879193816
 }
